@@ -1,0 +1,1744 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Apartment Detail</title>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link href="css/bootstrap.min.css" rel="stylesheet" />
+        <link href="css/style.css" rel="stylesheet" />
+        <link href="css/responsive.css" rel="stylesheet" />
+        <link href="css/swiper-bundle.min.css" rel="stylesheet" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.css" />
+
+        <script src="js/bootstrap.bundle.min.js"></script> 
+        <script src="js/swiper-bundle.min.js"></script>
+
+
+    </head>
+    <body>
+        <div class="dv_wrapper">
+            <header>
+                <nav class="navbar navbar-expand-lg dv_navbar d-xxl-block d-xl-block d-lg-block d-none">
+                    <div class="container">
+                        <a class="navbar-brand" href="index.html">
+                            <img src="images/logo.svg" alt="Orville Real Estate" />
+                        </a>
+                        <div class="d-xxl-none d-xl-none d-lg-none d-md-block d-sm-block d-block">
+                            <ul class="list-group list-group-horizontal bg-transparent">
+                                <li class="list-group-item bg-transparent border-0 pt-3 pe-sm-0">
+                                    <a href="#">
+                                        <svg width="24" height="24" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M1 8C1 8.91925 1.18106 9.82951 1.53284 10.6788C1.88463 11.5281 2.40024 12.2997 3.05025 12.9497C3.70026 13.5998 4.47194 14.1154 5.32122 14.4672C6.1705 14.8189 7.08075 15 8 15C8.91925 15 9.82951 14.8189 10.6788 14.4672C11.5281 14.1154 12.2997 13.5998 12.9497 12.9497C13.5998 12.2997 14.1154 11.5281 14.4672 10.6788C14.8189 9.82951 15 8.91925 15 8C15 7.08075 14.8189 6.1705 14.4672 5.32122C14.1154 4.47194 13.5998 3.70026 12.9497 3.05025C12.2997 2.40024 11.5281 1.88463 10.6788 1.53284C9.82951 1.18106 8.91925 1 8 1C7.08075 1 6.1705 1.18106 5.32122 1.53284C4.47194 1.88463 3.70026 2.40024 3.05025 3.05025C2.40024 3.70026 1.88463 4.47194 1.53284 5.32122C1.18106 6.1705 1 7.08075 1 8Z"
+                                                stroke="white"
+                                                stroke-width="1.5"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                            />
+                                            <path d="M19 19L13 13" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                        </svg>
+                                    </a>
+                                </li>
+                                <li class="list-group-item bg-transparent border-0 pt-1 p-0 ms-sm-5">
+                                    <svg type="button" data-bs-toggle="modal" data-bs-target="#mobilemenu" xmlns="http://www.w3.org/2000/svg"  width="45"  height="45"  viewBox="0 0 24 24"  fill="none"  stroke="#ffffff"  stroke-width="1"  stroke-linecap="round"  stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M4 8l16 0" /><path d="M4 16l16 0" /></svg>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                            <ul class="navbar-nav ms-auto dv_navbar_ul">
+                                <li class="nav-item">
+                                    <a class="nav-link" href="buy-properties.html">Buy</a>
+                                </li>
+                                <li class="nav-item"><a class="nav-link" href="building-based-apartment-col.html">Rent</a></li>
+                                <li class="nav-item"><a class="nav-link" href="building-based-apartment-col.html">Residential</a></li>
+                                <li class="nav-item"><a class="nav-link" href="building-based-apartment-col.html">Commercial</a></li>
+                                <li class="nav-item"><a class="nav-link" href="floor-plan-country.html">Floor Plans</a></li>
+                                <li class="nav-item"><a class="nav-link" href="list-your-properties.html">List your properties</a></li>
+                                <li class="nav-item d-none d-lg-block d-xl-block d-xxl-block">
+                                    <a class="nav-link dv_search_icon" href="building-based-apartment-col.html"><img src="images/search.png" alt="" /></a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+                 <div class="d-xxl-none d-xl-none d-lg-none d-block">
+                    <div class="bg-light p-3">
+                        <div class="row d-flex align-items-center">
+                            <div class="col-3 d-flex align-items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" viewBox="0 0 24 24" fill="none" stroke="#BC955C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-left">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                    <path d="M15 6l-6 6l6 6" />
+                                </svg>
+                            </div>
+                            <div class="col-5 p-0 d-flex justify-content-center align-items-center">
+                                <img src="images/orville-blue.svg" class="img-fluid">
+                            </div>
+                            <div class="col-4 ps-0 d-flex justify-content-end align-items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" viewBox="0 0 24 24" fill="none" stroke="#BC955C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="me-3">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                    <path d="M6 12m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+                                    <path d="M18 6m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+                                    <path d="M18 18m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+                                    <path d="M8.7 10.7l6.6 -3.4" />
+                                    <path d="M8.7 13.3l6.6 3.4" />
+                                </svg>
+                                <svg  xmlns="http://www.w3.org/2000/svg"  width="35"  height="35"  viewBox="0 0 24 24"  fill="none"  stroke="#BC955C"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-heart"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" /></svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- /nav -->
+            </header>
+            <!-- /header -->
+            <div class="dv_content">
+
+                <!-- ! Breadcrumb start -->
+
+
+                <div class="dv_breadcrumb py-3 bg-light d-xxl-block d-xl-block d-lg-block d-none">
+                    <div class="container">
+                        <nav aria-label="breadcrumb">
+                          <ol class="breadcrumb mb-0 font-14">
+                            <li class="breadcrumb-item"><a class="text-blue text-decoration-none fw-600" href="#">Home </a></li>
+                            <li class="breadcrumb-item"><a class="text-blue text-decoration-none fw-600" href="#">Property for sale in dubai </a></li>
+                            <li class="breadcrumb-item"><a class="text-blue text-decoration-none fw-600" href="#">Al Saraya Plaza </a></li>
+                            <li class="breadcrumb-item active" aria-current="page">304, 3rd Floor,  Saraya Plaza Building </li>
+                          </ol>
+                        </nav>
+                    </div>
+                </div>
+
+              
+                <!-- ! Breadcrumb end -->
+
+                <!-- ! apartment gallery starts -->
+
+                <div class="dv_apartment_gallery py-xxl-5 py-xl-5 py-lg-5 py-md-3 py-sm-3 py-xs-3 py-4">
+                    <div class="container">
+                        <div class="d-xxl-none d-xl-none d-lg-none d-block">
+                            <div class="swiper apartment_mob">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <a href="images/apartment-detail-mob/1.jpg" data-fancybox="gallery">
+                                            <img src="images/apartment-detail-mob/1.jpg" class="w-100 rounded-4">
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="images/apartment-detail-mob/2.jpg" data-fancybox="gallery">
+                                            <img src="images/apartment-detail-mob/2.jpg" class="w-100 rounded-4">
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="images/apartment-detail-mob/3.jpg" data-fancybox="gallery">
+                                            <img src="images/apartment-detail-mob/3.jpg" class="w-100 rounded-4">
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="images/apartment-detail-mob/1.jpg" data-fancybox="gallery">
+                                            <img src="images/apartment-detail-mob/1.jpg" class="w-100 rounded-4">
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="images/apartment-detail-mob/2.jpg" data-fancybox="gallery">
+                                            <img src="images/apartment-detail-mob/2.jpg" class="w-100 rounded-4">
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="images/apartment-detail-mob/3.jpg" data-fancybox="gallery">
+                                            <img src="images/apartment-detail-mob/3.jpg" class="w-100 rounded-4">
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="images/apartment-detail-mob/1.jpg" data-fancybox="gallery">
+                                            <img src="images/apartment-detail-mob/1.jpg" class="w-100 rounded-4">
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="images/apartment-detail-mob/2.jpg" data-fancybox="gallery">
+                                            <img src="images/apartment-detail-mob/2.jpg" class="w-100 rounded-4">
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="images/apartment-detail-mob/3.jpg" data-fancybox="gallery">
+                                            <img src="images/apartment-detail-mob/3.jpg" class="w-100 rounded-4">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="swiper-pagination"></div>
+                            </div>
+                        </div>
+                        <div class="d-xxl-none d-xl-none d-lg-none d-block">
+                            <div class="mt-4 mb-2 text-blue text-truncate text-nowrap overflow-auto">
+                                <ul class="list-group list-group-horizontal border-0 w-100 font-18">
+                                     <li class="list-group-item border-0 text-center px-4 py-3 bg-light rounded-5 me-3 fw-700 font-15 text-blue text-capitalize">
+                                        <svg class="me-2"  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-transform-point-bottom-left"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 3m0 1a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1z" /><path d="M3 17m0 1a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1z" fill="currentColor" /><path d="M17 3m0 1a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1z" /><path d="M17 17m0 1a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1z" /><path d="M11 5h2" /><path d="M5 11v2" /><path d="M19 11v2" /><path d="M11 19h2" /></svg> Floor Plan
+                                     </li>
+                                     <li class="list-group-item border-0 text-center px-4 py-3 bg-light rounded-5 me-3 fw-700 font-15 text-blue text-capitalize">
+                                        <svg class="me-2"  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-view-360-number"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M14 6a1 1 0 0 0 -1 -1h-2a1 1 0 0 0 -1 1v6a1 1 0 0 0 1 1h2a1 1 0 0 0 1 -1v-2a1 1 0 0 0 -1 -1h-3" /><path d="M3 5h2.5a1.5 1.5 0 0 1 1.5 1.5v1a1.5 1.5 0 0 1 -1.5 1.5h-1.5h1.5a1.5 1.5 0 0 1 1.5 1.5v1a1.5 1.5 0 0 1 -1.5 1.5h-2.5" /><path d="M17 7v4a2 2 0 1 0 4 0v-4a2 2 0 1 0 -4 0z" /><path d="M3 16c0 1.657 4.03 3 9 3s9 -1.343 9 -3" /></svg> virtual tour
+                                     </li>
+                                     <li class="list-group-item border-0 text-center px-4 py-3 bg-light rounded-5 fw-700 font-15 text-blue text-capitalize">
+                                        <svg class="me-2"  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-map-pin"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" /><path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0z" /></svg> Map
+                                     </li>
+                                </ul>
+                            </div>
+                        </div>
+
+
+
+                        <div class="d-xxl-block d-xl-block d-lg-block d-none">
+                            <div class="row">
+                                <div class="col-xxl-9 col-xl-9 col-xl-9 col-lg-9 col-md-9 position-relative">
+                                    <a href="images/apartment-gallery/1.jpg" data-fancybox="gallery">
+                                        <img src="images/apartment-gallery/1.jpg" class="w-100 rounded-4">
+                                    </a>
+                                    <ul class="position-absolute bottom-0 pb-4 ps-5 d-flex justify-content-center">
+                                        <li class="list-group-item me-3"><a href="#!" class="px-3 py-2 font-14 rounded-pill bg-black text-white text-decoration-none" style="--bs-bg-opacity: 0.5;"><svg  xmlns="http://www.w3.org/2000/svg"  width="18"  height="18"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-map-pin"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" /><path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0z" /></svg> Map</a></li>
+                                        <li class="list-group-item"><a href="#!" class="px-3 py-2 font-14 rounded-pill bg-black text-white text-decoration-none" style="--bs-bg-opacity: 0.5;"><svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-map-pin"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" /><path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0z" /></svg> Brochure</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-xxl-3 col-xl-3 col-xl-3 col-lg-3 col-md-3">
+                                    <div class="row">
+                                        <div class="col-12 ps-0 position-relative mb-4">
+                                            <a href="images/apartment-gallery/2.jpg" data-fancybox="gallery">
+                                                <img src="images/apartment-gallery/2.jpg" class="w-100 rounded-4">
+                                            </a>
+                                        </div>
+                                        <div class="col-12 ps-0 position-relative mb-4">
+                                            <a href="images/apartment-gallery/3.jpg" data-fancybox="gallery">
+                                                <img src="images/apartment-gallery/3.jpg" class="w-100 rounded-4">
+                                            </a>
+                                        </div>
+                                        <div class="col-12 ps-0 position-relative">
+                                            <a href="images/apartment-gallery/4.jpg" data-fancybox="gallery">
+                                                <img src="images/apartment-gallery/4.jpg" class="w-100 rounded-4">
+                                            </a>
+                                        </div>
+                                    </div>    
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- ! apartment gallery end -->
+
+
+                <div class="dv_all_properties_list">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-xxl-9 col-xl-9 col-xl-9 col-lg-9 col-md-12 col-sm-12 col-xs-12 col-12">
+                                <div class="dv_apartment_detail">
+                                    <div class="dv_apart_price font-30 text-gold mb-1 fw-700">
+                                        AED 17,345 <span class="font-16 font-md-14 font-sm-14 font-xs-12 ms-2 text-gray fw-400">Monthly</span>
+                                    </div>
+                                    <div class="text-black fw-600 font-24 dv_apart_address mb-2">
+                                        304, 3rd Floor,  Saraya Plaza Building
+                                    </div>
+                                    <div class="text-gray font-18 dv_apart_address">
+                                        <svg  xmlns="http://www.w3.org/2000/svg"  width="20"  height="20"  viewBox="0 0 24 24"  fill="#BC955C"  class="icon icon-tabler icons-tabler-filled icon-tabler-map-pin"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M18.364 4.636a9 9 0 0 1 .203 12.519l-.203 .21l-4.243 4.242a3 3 0 0 1 -4.097 .135l-.144 -.135l-4.244 -4.243a9 9 0 0 1 12.728 -12.728zm-6.364 3.364a3 3 0 1 0 0 6a3 3 0 0 0 0 -6z" /></svg> Al Rigga, Al muraqabat road, Al Rigga, Dubai, UAE
+                                    </div>
+                                    <div class="mt-4 mb-2 text-blue text-truncate text-nowrap overflow-auto">
+                                        <ul class="list-group list-group-horizontal border-0 w-100 font-18">
+                                             <li class="list-group-item border-0 p-0 pe-4 text-start">
+                                                <svg class="me-2" width="18" height="18" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M1 24.4506H24.529" stroke="#BC955C" stroke-width="1.63396" stroke-linecap="round" stroke-linejoin="round"/> <path d="M8.8418 7.4574H10.149" stroke="#BC955C" stroke-width="1.63396" stroke-linecap="round" stroke-linejoin="round"/> <path d="M8.8418 12.686H10.149" stroke="#BC955C" stroke-width="1.63396" stroke-linecap="round" stroke-linejoin="round"/> <path d="M8.8418 17.9147H10.149" stroke="#BC955C" stroke-width="1.63396" stroke-linecap="round" stroke-linejoin="round"/> <path d="M15.3789 7.45728H16.6861" stroke="#BC955C" stroke-width="1.63396" stroke-linecap="round" stroke-linejoin="round"/> <path d="M15.3789 12.686H16.6861" stroke="#BC955C" stroke-width="1.63396" stroke-linecap="round" stroke-linejoin="round"/> <path d="M15.3789 17.9147H16.6861" stroke="#BC955C" stroke-width="1.63396" stroke-linecap="round" stroke-linejoin="round"/> <path d="M3.61328 24.4505V3.53584C3.61328 2.84248 3.88872 2.17751 4.379 1.68723C4.86928 1.19695 5.53425 0.921509 6.22762 0.921509H19.2993C19.9927 0.921509 20.6576 1.19695 21.1479 1.68723C21.6382 2.17751 21.9136 2.84248 21.9136 3.53584V24.4505" stroke="#BC955C" stroke-width="1.63396" stroke-linecap="round" stroke-linejoin="round"/> </svg> Apartment
+                                             </li>
+                                             <li class="list-group-item border-0 p-0 pe-4 text-start">
+                                                <svg class="me-2" width="24" height="16" viewBox="0 0 18 10" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M3.06055 2.36455C3.06055 2.80428 3.23523 3.226 3.54616 3.53693C3.8571 3.84787 4.27882 4.02255 4.71855 4.02255C5.15828 4.02255 5.58 3.84787 5.89093 3.53693C6.20187 3.226 6.37655 2.80428 6.37655 2.36455C6.37655 1.92482 6.20187 1.5031 5.89093 1.19216C5.58 0.881225 5.15828 0.706543 4.71855 0.706543C4.27882 0.706543 3.8571 0.881225 3.54616 1.19216C3.23523 1.5031 3.06055 1.92482 3.06055 2.36455Z" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M17.1542 8.99653V6.50952H0.574219" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M0.574219 1.53552V8.99654" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M8.86426 6.50951H17.1543V4.85151C17.1543 4.19191 16.8923 3.55933 16.4258 3.09293C15.9594 2.62652 15.3269 2.3645 14.6673 2.3645H8.86426V6.50951Z" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> </svg> 2 Bedroom
+                                             </li>
+                                             <li class="list-group-item border-0 p-0 pe-4 text-start">
+                                                <svg class="me-2" width="18" height="18" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M1.70888 8.85156H14.9729C15.1928 8.85156 15.4036 8.9389 15.5591 9.09437C15.7146 9.24984 15.8019 9.4607 15.8019 9.68056V12.1676C15.8019 13.047 15.4525 13.8905 14.8307 14.5123C14.2088 15.1342 13.3654 15.4836 12.4859 15.4836H4.19589C3.31643 15.4836 2.47299 15.1342 1.85112 14.5123C1.22925 13.8905 0.879883 13.047 0.879883 12.1676V9.68056C0.879883 9.4607 0.967224 9.24984 1.12269 9.09437C1.27816 8.9389 1.48902 8.85156 1.70888 8.85156Z" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M3.36719 8.85152V3.04851C3.36719 2.60878 3.54187 2.18706 3.85281 1.87612C4.16374 1.56518 4.58546 1.3905 5.02519 1.3905H7.5122V3.25576" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M1.70898 16.3126L2.53799 15.0691" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M14.9726 16.3126L14.1436 15.0691" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> </svg> 3 Washroom
+                                             </li>
+                                             <li class="list-group-item border-0 p-0 pe-4 text-start">
+                                                <svg class="me-2" width="18" height="18" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M10.4736 1.2196H13.7896V4.53561" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M8.81641 6.19361L13.7904 1.2196" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M3.84237 14.4836H0.526367V11.1676" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M0.526367 14.4835L5.50038 9.50952" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M10.4736 14.4836H13.7896V11.1676" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M8.81641 9.50952L13.7904 14.4835" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M3.84237 1.2196H0.526367V4.53561" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M0.526367 1.2196L5.50038 6.19361" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> </svg> 1234 sq. ft
+                                             </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div class="d-xxl-none d-xl-none d-lg-none d-block">
+                                    <div class="container p-0">
+                                        <ul class="list-group list-group-horizontal d-flex w-100 mt-5">
+                                            <li class="list-group-item border-0 p-0 flex-fill">
+                                                <a href="#!" class="btn btn-default border-0 py-2 px-2 font-15 fw-700 text-capitalize rounded-pill btn-primary w-100" style="background: #256BD3;">
+                                                    <img src="images/call-cta.png" class="w-100">
+                                                </a>
+                                            </li>
+                                            <li class="list-group-item border-0 py-0 flex-fill">
+                                                <a href="#!" class="btn btn-default border-0 py-2 px-2 font-15 fw-700 text-capitalize rounded-pill btn-primary w-100" style="background: #25D366;">
+                                                    <img src="images/whatsapp-cta.png" class="w-100">
+                                                </a>
+                                            </li>
+                                            <li class="list-group-item border-0 p-0 flex-fill">
+                                                <a href="#!" class="btn btn-default border-0 py-2 px-2 font-15 fw-700 text-capitalize rounded-pill btn-primary w-100" style="background: #D32528;">
+                                                    <img src="images/email-cta.png" class="w-100">
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+
+
+
+                                <!-- ! description start -->
+
+                                <div class="dv_description pt-5 pb-4 border-bottom mb-5">
+                                    <p class="text-gray font-18">Orville Real Estate is delighted to present this stunning property in Creek Beach, located at the heart of Dubai Creek Harbour.</p>
+                                    <p class="text-gray font-18 fw-700">Key Highlights</p>
+                                    <ul class="text-gray font-18">
+                                        <li>Spacious 2 bedrooms with en-suite bathrooms</li>
+                                        <li>Built-up area of 759.07 sq. ft</li>
+                                        <li>Modern finishes and contemporary furnishings</li>
+                                        <li>Exclusive access to a range of high-end amenities</li>
+                                        <li>Secure parking available</li>
+                                        <li>Perfect for end-users and investors alike</li>
+                                    </ul>
+                                    <a href="#!" class="text-blue font-18 fw-600 text-decoration-underline my-2 d-block">Read more <svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-down"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M6 9l6 6l6 -6" /></svg></a>
+                                </div>
+
+                                <!-- ! description end -->
+
+                                <!-- ! Property information start -->
+
+
+                                <div class="dv_property_information pb-5 mb-5">
+                                    <div class="container ps-0 pe-xs-0 pe-sm-0 pe-md-0">
+                                        <div class="d-block mb-5">
+                                            <h4 class="text-start p-0 fw-700 font-22 font-md-22 font-xs-18 mt-sm-0 mb-xs-18 d-block text-transform-none pb-4"><svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="#BC955C"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="me-3"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M4 21v-15c0 -1 1 -2 2 -2h5c1 0 2 1 2 2v15" /><path d="M16 8h2c1 0 2 1 2 2v11" /><path d="M3 21h18" /><path d="M10 12v0" /><path d="M10 16v0" /><path d="M10 8v0" /><path d="M7 12v0" /><path d="M7 16v0" /><path d="M7 8v0" /><path d="M17 12v0" /><path d="M17 16v0" /></svg> Property Information </h4>
+                                            <div class="row">
+                                                <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-12 col-sm-12 col-xs-12 col-12">
+                                                    <div class="text-gray border-bottom font-18 pb-3 mb-3">
+                                                        Purpose : <span class="fw-600 text-black">For rent</span>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-12 col-sm-12 col-xs-12 col-12">
+                                                    <div class="text-gray border-bottom font-18 pb-3 mb-3">
+                                                        TruCheck™on : <span class="fw-600 text-black">For sale</span>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-12 col-sm-12 col-xs-12 col-12">
+                                                    <div class="text-gray border-bottom font-18 pb-3 mb-3">
+                                                        Reference no : <span class="fw-600 text-black">Orville - KEYONE-S-AP8108</span>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-12 col-sm-12 col-xs-12 col-12">
+                                                    <div class="text-gray border-bottom font-18 pb-3 mb-3">
+                                                        Completion : <span class="fw-600 text-black">Ready</span>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-12 col-sm-12 col-xs-12 col-12">
+                                                    <div class="text-gray border-bottom font-18 pb-3 mb-3">
+                                                        Add on : <span class="fw-600 text-black">20 December 2024 </span>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-12 col-sm-12 col-xs-12 col-12">
+                                                    <div class="text-gray border-bottom font-18 pb-3 mb-3">
+                                                        Furnishing : <span class="fw-600 text-black">Unfurnished </span>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-12 col-sm-12 col-xs-12 col-12">
+                                                    <div class="text-gray border-bottom font-18 pb-3 mb-3">
+                                                        Furnishing : <span class="fw-600 text-black">Service charges </span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="d-block mb-5">
+                                            <h4 class="text-start p-0 fw-700 font-22 font-md-22 font-xs-18 mt-sm-0 mb-xs-18 d-block text-transform-none pb-4"><svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="#BC955C"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="me-3"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M7 12l5 5l10 -10" /><path d="M2 12l5 5m5 -5l5 -5" /></svg> Property Information </h4>
+                                            <div class="row">
+                                                <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-12 col-sm-12 col-xs-12 col-12">
+                                                    <div class="text-gray border-bottom font-18 pb-3 mb-3">
+                                                        Project Handling : <span class="fw-600 text-black">Orville Real Estate </span>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-12 col-sm-12 col-xs-12 col-12">
+                                                    <div class="text-gray border-bottom font-18 pb-3 mb-3">
+                                                        Usage : <span class="fw-600 text-black">Residential </span>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-12 col-sm-12 col-xs-12 col-12">
+                                                    <div class="text-gray border-bottom font-18 pb-3 mb-3">
+                                                        Reference no : <span class="fw-600 text-black">Orville - KEYONE-S-AP8108</span>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-12 col-sm-12 col-xs-12 col-12">
+                                                    <div class="text-gray border-bottom font-18 pb-3 mb-3">
+                                                        Ownership : <span class="fw-600 text-black">Freehold </span>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-12 col-sm-12 col-xs-12 col-12">
+                                                    <div class="text-gray border-bottom font-18 pb-3 mb-3">
+                                                        Parking Availability : <span class="fw-600 text-black">20 December 2024 </span>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-12 col-sm-12 col-xs-12 col-12">
+                                                    <div class="text-gray border-bottom font-18 pb-3 mb-3">
+                                                        Built-up Area : <span class="fw-600 text-black">1923 sq.ft </span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="d-block mb-5">
+                                            <h4 class="text-start p-0 fw-700 font-22 font-md-22 font-xs-18 mt-sm-0 mb-xs-18 d-block text-transform-none pb-4"><svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg" class="me-3"> <g clip-path="url(#clip0_1018_8587)"> <path d="M4 6.90356C4 6.37313 4.21071 5.86442 4.58579 5.48935C4.96086 5.11428 5.46957 4.90356 6 4.90356H18C18.5304 4.90356 19.0391 5.11428 19.4142 5.48935C19.7893 5.86442 20 6.37313 20 6.90356V18.9036C20 19.434 19.7893 19.9427 19.4142 20.3178C19.0391 20.6929 18.5304 20.9036 18 20.9036H6C5.46957 20.9036 4.96086 20.6929 4.58579 20.3178C4.21071 19.9427 4 19.434 4 18.9036V6.90356Z" stroke="#BC955C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/> <path d="M8 16.9036V16.9136" stroke="#BC955C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/> <path d="M8 12.9036V12.9136" stroke="#BC955C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/> <path d="M8 8.90356V8.91356" stroke="#BC955C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/> <path d="M16 16.9036V16.9136" stroke="#BC955C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/> <path d="M16 12.9036V12.9136" stroke="#BC955C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/> <path d="M16 8.90356V8.91356" stroke="#BC955C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/> <path d="M12 8.90356V8.91356" stroke="#BC955C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/> <path d="M12 16.9036V16.9136" stroke="#BC955C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/> </g> <defs> <clipPath id="clip0_1018_8587"> <rect width="24" height="24" fill="white" transform="translate(0 0.903564)"/> </clipPath> </defs> </svg> Other Amenities </h4>
+                                            <div class="row">
+                                                <div class="col-xxl-4 col-xl-4 col-lg-4 col-md-6 col-sm-6 col-xs-12 col-12">
+                                                    <div class="bg-light mb-4">
+                                                        <div class="input-group bg-none text-center d-flex align-items-center flex-nowrap w-100">
+                                                            <span class="input-group-text bg-light-dark p-4 border-0 rounded-0 me-3">
+                                                                <svg width="40" height="37" viewBox="0 0 40 37" fill="none" xmlns="http://www.w3.org/2000/svg"> 
+                                                                    <path d="M33.997 9.20068H29.011C28.0213 9.20089 27.0722 9.59423 26.3724 10.2942L10.6718 25.9948H6.00682C4.76958 25.9948 3.58301 26.4863 2.70815 27.3611C1.83329 28.236 1.3418 29.4226 1.3418 30.6598C1.3418 31.897 1.83329 33.0836 2.70815 33.9585C3.58301 34.8333 4.76958 35.3248 6.00682 35.3248H12.8588C13.8485 35.3246 14.7976 34.9313 15.4973 34.2313L31.1979 18.5307H33.997C35.2342 18.5307 36.4208 18.0392 37.2956 17.1644C38.1705 16.2895 38.662 15.1029 38.662 13.8657C38.662 12.6285 38.1705 11.4419 37.2956 10.567C36.4208 9.69218 35.2342 9.20068 33.997 9.20068Z" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                    <path d="M8.80566 14.7986V1.73657" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                    <path d="M3.20801 7.3346L8.80604 1.73657L14.4041 7.3346" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                </svg>
+                                                            </span>
+                                                            <span class="d-block font-18 fw-500 text-capitalize text-nowrap">Elevators</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xxl-4 col-xl-4 col-lg-4 col-md-6 col-sm-6 col-xs-12 col-12">
+                                                    <div class="bg-light mb-4">
+                                                        <div class="input-group bg-none text-center d-flex align-items-center flex-nowrap w-100">
+                                                            <span class="input-group-text bg-light-dark p-4 border-0 rounded-0 me-3">
+                                                                <svg width="40" height="37" viewBox="0 0 40 37" fill="none" xmlns="http://www.w3.org/2000/svg"> 
+                                                                    <path d="M33.997 9.20068H29.011C28.0213 9.20089 27.0722 9.59423 26.3724 10.2942L10.6718 25.9948H6.00682C4.76958 25.9948 3.58301 26.4863 2.70815 27.3611C1.83329 28.236 1.3418 29.4226 1.3418 30.6598C1.3418 31.897 1.83329 33.0836 2.70815 33.9585C3.58301 34.8333 4.76958 35.3248 6.00682 35.3248H12.8588C13.8485 35.3246 14.7976 34.9313 15.4973 34.2313L31.1979 18.5307H33.997C35.2342 18.5307 36.4208 18.0392 37.2956 17.1644C38.1705 16.2895 38.662 15.1029 38.662 13.8657C38.662 12.6285 38.1705 11.4419 37.2956 10.567C36.4208 9.69218 35.2342 9.20068 33.997 9.20068Z" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                    <path d="M8.80566 14.7986V1.73657" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                    <path d="M3.20801 7.3346L8.80604 1.73657L14.4041 7.3346" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                </svg>
+                                                            </span>
+                                                            <span class="d-block font-18 fw-500 text-capitalize text-nowrap">Security</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xxl-4 col-xl-4 col-lg-4 col-md-6 col-sm-6 col-xs-12 col-12">
+                                                    <div class="bg-light mb-4">
+                                                        <div class="input-group bg-none text-center d-flex align-items-center flex-nowrap w-100">
+                                                            <span class="input-group-text bg-light-dark p-4 border-0 rounded-0 me-3">
+                                                                <svg width="40" height="37" viewBox="0 0 40 37" fill="none" xmlns="http://www.w3.org/2000/svg"> 
+                                                                    <path d="M33.997 9.20068H29.011C28.0213 9.20089 27.0722 9.59423 26.3724 10.2942L10.6718 25.9948H6.00682C4.76958 25.9948 3.58301 26.4863 2.70815 27.3611C1.83329 28.236 1.3418 29.4226 1.3418 30.6598C1.3418 31.897 1.83329 33.0836 2.70815 33.9585C3.58301 34.8333 4.76958 35.3248 6.00682 35.3248H12.8588C13.8485 35.3246 14.7976 34.9313 15.4973 34.2313L31.1979 18.5307H33.997C35.2342 18.5307 36.4208 18.0392 37.2956 17.1644C38.1705 16.2895 38.662 15.1029 38.662 13.8657C38.662 12.6285 38.1705 11.4419 37.2956 10.567C36.4208 9.69218 35.2342 9.20068 33.997 9.20068Z" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                    <path d="M8.80566 14.7986V1.73657" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                    <path d="M3.20801 7.3346L8.80604 1.73657L14.4041 7.3346" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                </svg>
+                                                            </span>
+                                                            <span class="d-block font-18 fw-500 text-capitalize text-nowrap">Air Conditioner</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xxl-4 col-xl-4 col-lg-4 col-md-6 col-sm-6 col-xs-12 col-12">
+                                                    <div class="bg-light mb-4">
+                                                        <div class="input-group bg-none text-center d-flex align-items-center flex-nowrap w-100">
+                                                            <span class="input-group-text bg-light-dark p-4 border-0 rounded-0 me-3">
+                                                                <svg width="40" height="37" viewBox="0 0 40 37" fill="none" xmlns="http://www.w3.org/2000/svg"> 
+                                                                    <path d="M33.997 9.20068H29.011C28.0213 9.20089 27.0722 9.59423 26.3724 10.2942L10.6718 25.9948H6.00682C4.76958 25.9948 3.58301 26.4863 2.70815 27.3611C1.83329 28.236 1.3418 29.4226 1.3418 30.6598C1.3418 31.897 1.83329 33.0836 2.70815 33.9585C3.58301 34.8333 4.76958 35.3248 6.00682 35.3248H12.8588C13.8485 35.3246 14.7976 34.9313 15.4973 34.2313L31.1979 18.5307H33.997C35.2342 18.5307 36.4208 18.0392 37.2956 17.1644C38.1705 16.2895 38.662 15.1029 38.662 13.8657C38.662 12.6285 38.1705 11.4419 37.2956 10.567C36.4208 9.69218 35.2342 9.20068 33.997 9.20068Z" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                    <path d="M8.80566 14.7986V1.73657" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                    <path d="M3.20801 7.3346L8.80604 1.73657L14.4041 7.3346" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                </svg>
+                                                            </span>
+                                                            <span class="d-block font-18 fw-500 text-capitalize text-nowrap">Maintenance </span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xxl-4 col-xl-4 col-lg-4 col-md-6 col-sm-6 col-xs-12 col-12">
+                                                    <div class="bg-light mb-4">
+                                                        <div class="input-group bg-none text-center d-flex align-items-center flex-nowrap w-100">
+                                                            <span class="input-group-text bg-light-dark p-4 border-0 rounded-0 me-3">
+                                                                <svg width="40" height="37" viewBox="0 0 40 37" fill="none" xmlns="http://www.w3.org/2000/svg"> 
+                                                                    <path d="M33.997 9.20068H29.011C28.0213 9.20089 27.0722 9.59423 26.3724 10.2942L10.6718 25.9948H6.00682C4.76958 25.9948 3.58301 26.4863 2.70815 27.3611C1.83329 28.236 1.3418 29.4226 1.3418 30.6598C1.3418 31.897 1.83329 33.0836 2.70815 33.9585C3.58301 34.8333 4.76958 35.3248 6.00682 35.3248H12.8588C13.8485 35.3246 14.7976 34.9313 15.4973 34.2313L31.1979 18.5307H33.997C35.2342 18.5307 36.4208 18.0392 37.2956 17.1644C38.1705 16.2895 38.662 15.1029 38.662 13.8657C38.662 12.6285 38.1705 11.4419 37.2956 10.567C36.4208 9.69218 35.2342 9.20068 33.997 9.20068Z" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                    <path d="M8.80566 14.7986V1.73657" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                    <path d="M3.20801 7.3346L8.80604 1.73657L14.4041 7.3346" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                </svg>
+                                                            </span>
+                                                            <span class="d-block font-18 fw-500 text-capitalize text-nowrap">Event Space</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xxl-4 col-xl-4 col-lg-4 col-md-6 col-sm-6 col-xs-12 col-12">
+                                                    <div class="bg-light mb-4">
+                                                        <div class="input-group bg-none text-center d-flex align-items-center flex-nowrap w-100">
+                                                            <span class="input-group-text bg-light-dark p-4 border-0 rounded-0 me-3">
+                                                                <svg width="40" height="37" viewBox="0 0 40 37" fill="none" xmlns="http://www.w3.org/2000/svg"> 
+                                                                    <path d="M33.997 9.20068H29.011C28.0213 9.20089 27.0722 9.59423 26.3724 10.2942L10.6718 25.9948H6.00682C4.76958 25.9948 3.58301 26.4863 2.70815 27.3611C1.83329 28.236 1.3418 29.4226 1.3418 30.6598C1.3418 31.897 1.83329 33.0836 2.70815 33.9585C3.58301 34.8333 4.76958 35.3248 6.00682 35.3248H12.8588C13.8485 35.3246 14.7976 34.9313 15.4973 34.2313L31.1979 18.5307H33.997C35.2342 18.5307 36.4208 18.0392 37.2956 17.1644C38.1705 16.2895 38.662 15.1029 38.662 13.8657C38.662 12.6285 38.1705 11.4419 37.2956 10.567C36.4208 9.69218 35.2342 9.20068 33.997 9.20068Z" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                    <path d="M8.80566 14.7986V1.73657" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                    <path d="M3.20801 7.3346L8.80604 1.73657L14.4041 7.3346" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                </svg>
+                                                            </span>
+                                                            <span class="d-block font-18 fw-500 text-capitalize text-nowrap">Gym &amp; Fitness</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xxl-4 col-xl-4 col-lg-4 col-md-6 col-sm-6 col-xs-12 col-12">
+                                                    <div class="bg-light mb-4">
+                                                        <div class="input-group bg-none text-center d-flex align-items-center flex-nowrap w-100">
+                                                            <span class="input-group-text bg-light-dark p-4 border-0 rounded-0 me-3">
+                                                                <svg width="40" height="37" viewBox="0 0 40 37" fill="none" xmlns="http://www.w3.org/2000/svg"> 
+                                                                    <path d="M33.997 9.20068H29.011C28.0213 9.20089 27.0722 9.59423 26.3724 10.2942L10.6718 25.9948H6.00682C4.76958 25.9948 3.58301 26.4863 2.70815 27.3611C1.83329 28.236 1.3418 29.4226 1.3418 30.6598C1.3418 31.897 1.83329 33.0836 2.70815 33.9585C3.58301 34.8333 4.76958 35.3248 6.00682 35.3248H12.8588C13.8485 35.3246 14.7976 34.9313 15.4973 34.2313L31.1979 18.5307H33.997C35.2342 18.5307 36.4208 18.0392 37.2956 17.1644C38.1705 16.2895 38.662 15.1029 38.662 13.8657C38.662 12.6285 38.1705 11.4419 37.2956 10.567C36.4208 9.69218 35.2342 9.20068 33.997 9.20068Z" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                    <path d="M8.80566 14.7986V1.73657" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                    <path d="M3.20801 7.3346L8.80604 1.73657L14.4041 7.3346" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                </svg>
+                                                            </span>
+                                                            <span class="d-block font-18 fw-500 text-capitalize text-nowrap">Guest rest room</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xxl-4 col-xl-4 col-lg-4 col-md-6 col-sm-6 col-xs-12 col-12">
+                                                    <div class="bg-light mb-4">
+                                                        <div class="input-group bg-none text-center d-flex align-items-center flex-nowrap w-100">
+                                                            <span class="input-group-text bg-light-dark p-4 border-0 rounded-0 me-3">
+                                                                <svg width="40" height="37" viewBox="0 0 40 37" fill="none" xmlns="http://www.w3.org/2000/svg"> 
+                                                                    <path d="M33.997 9.20068H29.011C28.0213 9.20089 27.0722 9.59423 26.3724 10.2942L10.6718 25.9948H6.00682C4.76958 25.9948 3.58301 26.4863 2.70815 27.3611C1.83329 28.236 1.3418 29.4226 1.3418 30.6598C1.3418 31.897 1.83329 33.0836 2.70815 33.9585C3.58301 34.8333 4.76958 35.3248 6.00682 35.3248H12.8588C13.8485 35.3246 14.7976 34.9313 15.4973 34.2313L31.1979 18.5307H33.997C35.2342 18.5307 36.4208 18.0392 37.2956 17.1644C38.1705 16.2895 38.662 15.1029 38.662 13.8657C38.662 12.6285 38.1705 11.4419 37.2956 10.567C36.4208 9.69218 35.2342 9.20068 33.997 9.20068Z" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                    <path d="M8.80566 14.7986V1.73657" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                    <path d="M3.20801 7.3346L8.80604 1.73657L14.4041 7.3346" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                </svg>
+                                                            </span>
+                                                            <span class="d-block font-18 fw-500 text-capitalize text-nowrap">Pet Friendly</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xxl-4 col-xl-4 col-lg-4 col-md-6 col-sm-6 col-xs-12 col-12">
+                                                    <div class="bg-light mb-4">
+                                                        <div class="input-group bg-none text-center d-flex align-items-center flex-nowrap w-100">
+                                                            <span class="input-group-text bg-light-dark p-4 border-0 rounded-0 me-3">
+                                                                <svg width="40" height="37" viewBox="0 0 40 37" fill="none" xmlns="http://www.w3.org/2000/svg"> 
+                                                                    <path d="M33.997 9.20068H29.011C28.0213 9.20089 27.0722 9.59423 26.3724 10.2942L10.6718 25.9948H6.00682C4.76958 25.9948 3.58301 26.4863 2.70815 27.3611C1.83329 28.236 1.3418 29.4226 1.3418 30.6598C1.3418 31.897 1.83329 33.0836 2.70815 33.9585C3.58301 34.8333 4.76958 35.3248 6.00682 35.3248H12.8588C13.8485 35.3246 14.7976 34.9313 15.4973 34.2313L31.1979 18.5307H33.997C35.2342 18.5307 36.4208 18.0392 37.2956 17.1644C38.1705 16.2895 38.662 15.1029 38.662 13.8657C38.662 12.6285 38.1705 11.4419 37.2956 10.567C36.4208 9.69218 35.2342 9.20068 33.997 9.20068Z" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                    <path d="M8.80566 14.7986V1.73657" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                    <path d="M3.20801 7.3346L8.80604 1.73657L14.4041 7.3346" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                </svg>
+                                                            </span>
+                                                            <span class="d-block font-18 fw-500 text-capitalize text-nowrap">Playground</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xxl-4 col-xl-4 col-lg-4 col-md-6 col-sm-6 col-xs-12 col-12">
+                                                    <div class="bg-light mb-4">
+                                                        <div class="input-group bg-none text-center d-flex align-items-center flex-nowrap w-100">
+                                                            <span class="input-group-text bg-light-dark p-4 border-0 rounded-0 me-3">
+                                                                <svg width="40" height="37" viewBox="0 0 40 37" fill="none" xmlns="http://www.w3.org/2000/svg"> 
+                                                                    <path d="M33.997 9.20068H29.011C28.0213 9.20089 27.0722 9.59423 26.3724 10.2942L10.6718 25.9948H6.00682C4.76958 25.9948 3.58301 26.4863 2.70815 27.3611C1.83329 28.236 1.3418 29.4226 1.3418 30.6598C1.3418 31.897 1.83329 33.0836 2.70815 33.9585C3.58301 34.8333 4.76958 35.3248 6.00682 35.3248H12.8588C13.8485 35.3246 14.7976 34.9313 15.4973 34.2313L31.1979 18.5307H33.997C35.2342 18.5307 36.4208 18.0392 37.2956 17.1644C38.1705 16.2895 38.662 15.1029 38.662 13.8657C38.662 12.6285 38.1705 11.4419 37.2956 10.567C36.4208 9.69218 35.2342 9.20068 33.997 9.20068Z" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                    <path d="M8.80566 14.7986V1.73657" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                    <path d="M3.20801 7.3346L8.80604 1.73657L14.4041 7.3346" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                </svg>
+                                                            </span>
+                                                            <span class="d-block font-18 fw-500 text-capitalize text-nowrap">Parking</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xxl-4 col-xl-4 col-lg-4 col-md-6 col-sm-6 col-xs-12 col-12">
+                                                    <div class="bg-light mb-4">
+                                                        <div class="input-group bg-none text-center d-flex align-items-center flex-nowrap w-100">
+                                                            <span class="input-group-text bg-light-dark p-4 border-0 rounded-0 me-3">
+                                                                <svg width="40" height="37" viewBox="0 0 40 37" fill="none" xmlns="http://www.w3.org/2000/svg"> 
+                                                                    <path d="M33.997 9.20068H29.011C28.0213 9.20089 27.0722 9.59423 26.3724 10.2942L10.6718 25.9948H6.00682C4.76958 25.9948 3.58301 26.4863 2.70815 27.3611C1.83329 28.236 1.3418 29.4226 1.3418 30.6598C1.3418 31.897 1.83329 33.0836 2.70815 33.9585C3.58301 34.8333 4.76958 35.3248 6.00682 35.3248H12.8588C13.8485 35.3246 14.7976 34.9313 15.4973 34.2313L31.1979 18.5307H33.997C35.2342 18.5307 36.4208 18.0392 37.2956 17.1644C38.1705 16.2895 38.662 15.1029 38.662 13.8657C38.662 12.6285 38.1705 11.4419 37.2956 10.567C36.4208 9.69218 35.2342 9.20068 33.997 9.20068Z" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                    <path d="M8.80566 14.7986V1.73657" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                    <path d="M3.20801 7.3346L8.80604 1.73657L14.4041 7.3346" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                </svg>
+                                                            </span>
+                                                            <span class="d-block font-18 fw-500 text-capitalize text-nowrap">Swimming Pool</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xxl-4 col-xl-4 col-lg-4 col-md-6 col-sm-6 col-xs-12 col-12">
+                                                    <div class="bg-light mb-4">
+                                                        <div class="input-group bg-none text-center d-flex align-items-center flex-nowrap w-100">
+                                                            <span class="input-group-text bg-light-dark p-4 border-0 rounded-0 me-3">
+                                                                <svg width="40" height="37" viewBox="0 0 40 37" fill="none" xmlns="http://www.w3.org/2000/svg"> 
+                                                                    <path d="M33.997 9.20068H29.011C28.0213 9.20089 27.0722 9.59423 26.3724 10.2942L10.6718 25.9948H6.00682C4.76958 25.9948 3.58301 26.4863 2.70815 27.3611C1.83329 28.236 1.3418 29.4226 1.3418 30.6598C1.3418 31.897 1.83329 33.0836 2.70815 33.9585C3.58301 34.8333 4.76958 35.3248 6.00682 35.3248H12.8588C13.8485 35.3246 14.7976 34.9313 15.4973 34.2313L31.1979 18.5307H33.997C35.2342 18.5307 36.4208 18.0392 37.2956 17.1644C38.1705 16.2895 38.662 15.1029 38.662 13.8657C38.662 12.6285 38.1705 11.4419 37.2956 10.567C36.4208 9.69218 35.2342 9.20068 33.997 9.20068Z" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                    <path d="M8.80566 14.7986V1.73657" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                    <path d="M3.20801 7.3346L8.80604 1.73657L14.4041 7.3346" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                </svg>
+                                                            </span>
+                                                            <span class="d-block font-18 fw-500 text-capitalize text-nowrap">Near market</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-xxl-4 col-xl-4 col-lg-4 col-md-6 col-sm-6 col-xs-12 col-12">
+                                                    <div class="bg-light mb-4">
+                                                        <div class="input-group bg-none text-center d-flex align-items-center flex-nowrap w-100">
+                                                            <span class="input-group-text bg-light-dark p-4 border-0 rounded-0 me-3">
+                                                                <svg width="40" height="37" viewBox="0 0 40 37" fill="none" xmlns="http://www.w3.org/2000/svg"> 
+                                                                    <path d="M33.997 9.20068H29.011C28.0213 9.20089 27.0722 9.59423 26.3724 10.2942L10.6718 25.9948H6.00682C4.76958 25.9948 3.58301 26.4863 2.70815 27.3611C1.83329 28.236 1.3418 29.4226 1.3418 30.6598C1.3418 31.897 1.83329 33.0836 2.70815 33.9585C3.58301 34.8333 4.76958 35.3248 6.00682 35.3248H12.8588C13.8485 35.3246 14.7976 34.9313 15.4973 34.2313L31.1979 18.5307H33.997C35.2342 18.5307 36.4208 18.0392 37.2956 17.1644C38.1705 16.2895 38.662 15.1029 38.662 13.8657C38.662 12.6285 38.1705 11.4419 37.2956 10.567C36.4208 9.69218 35.2342 9.20068 33.997 9.20068Z" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                    <path d="M8.80566 14.7986V1.73657" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                    <path d="M3.20801 7.3346L8.80604 1.73657L14.4041 7.3346" stroke="black" stroke-width="2.23921" stroke-linecap="round" stroke-linejoin="round"></path> 
+                                                                </svg>
+                                                            </span>
+                                                            <span class="d-block font-18 fw-500 text-capitalize text-nowrap">Near Bank &amp; ATM</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                </div>
+                                        </div>
+                                        <div class="d-block mb-5">
+                                            <h4 class="text-start p-0 fw-700 font-22 font-md-22 font-xs-18 mt-sm-0 mb-xs-18 d-block text-transform-none pb-0"><svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="#BC955C"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="me-3"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M4 21v-15c0 -1 1 -2 2 -2h5c1 0 2 1 2 2v15" /><path d="M16 8h2c1 0 2 1 2 2v11" /><path d="M3 21h18" /><path d="M10 12v0" /><path d="M10 16v0" /><path d="M10 8v0" /><path d="M7 12v0" /><path d="M7 16v0" /><path d="M7 8v0" /><path d="M17 12v0" /><path d="M17 16v0" /></svg> Floor plans
+                                                <p class="text-start font-18 fw-500 text-gray mt-3 mb-4 mb-xs-20 w-md-100 font-sm-18 font-xs-14">Prime location with easy access, covered parking, and a private backyard for leisure and convenience </p>
+                                            </h4>
+                                            <div class="row">
+                                                <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-12 col-sm-12 col-xs-12 col-12">
+                                                    <a class="text-decoration-none" href="floor-plan-rehaan-6.html">
+                                                        <img src="images/floor-plan-1.png" class="w-100">
+                                                        <div class="py-4 text-center font-18 bg-gray-light text-blue fw-700">
+                                                            Unit 3 & 4
+                                                            <span class="fw-500 text-gray font-18 d-block">2 Beds & 2 Baths</span>
+                                                        </div>
+                                                    </a>
+                                                </div>
+                                                <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-12 col-sm-12 col-xs-12 col-12">
+                                                    <a class="text-decoration-none" href="floor-plan-rehaan-6.html">
+                                                        <img src="images/floor-plan-1.png" class="w-100">
+                                                        <div class="py-4 text-center font-18 bg-gray-light text-blue fw-700">
+                                                            Unit 3 & 4
+                                                            <span class="fw-500 text-gray font-18 d-block">2 Beds & 2 Baths</span>
+                                                        </div>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="map" id="propertymap"></div>
+                                    </div>
+                                </div>
+
+
+
+                                <!-- ! Property information end -->
+                            </div>
+                            <div class="col-xxl-3 col-xl-3 col-xl-3 col-lg-3 col-md-12 col-sm-12 col-xs-12 col-12">
+                                <div class="row">
+                                    <div class="col-12 ps-0 pe-xs-0 pe-sm-0 pe-md-0">
+                                        <div class="bg-light rounded-4 p-3 mb-3">
+                                            <div class="position-relative">
+                                                <img src="images/executive.png" class="w-100">
+                                                <img src="images/executive-circle.jpg" class="top-25 ms-3 position-absolute start-0 w-25 rounded-circle mt-5">
+                                            </div>
+                                            <div class="py-2 d-block text-end text-gray font-md-16 font-xs-16 font-xs-16">
+                                                345 review  |  <a href="write-review.html" class="text-blue fw-600 text-decoration-none">Write Review</a>
+                                            </div>
+                                            <div class="py-3 d-block text-black font-22 fw-600 cursor-pointer" onclick="window.location.href='executive-detail.html'">
+                                                Mohammad latif shaikh
+                                            </div>
+                                            <ul class="list-group list-group-horizontal">
+                                                <li class="list-group-item border-0 me-3 p-2 fw-700"><a href="#!" class="bg-white text-decoration-none font-12 text-blue"><svg  xmlns="http://www.w3.org/2000/svg"  width="20"  height="20"  viewBox="0 0 24 24"  fill="none"  stroke="#BC955C"  stroke-width="1.5"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-thumb-up"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M7 11v8a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1v-7a1 1 0 0 1 1 -1h3a4 4 0 0 0 4 -4v-1a2 2 0 0 1 4 0v5h3a2 2 0 0 1 2 2l-1 5a2 3 0 0 1 -2 2h-7a3 3 0 0 1 -3 -3" /></svg> Good Listner</a></li>
+                                                <li class="list-group-item border-0 p-2 fw-700"><a href="#!" class="bg-white text-decoration-none font-12 text-blue"><svg  xmlns="http://www.w3.org/2000/svg"  width="20"  height="20"  viewBox="0 0 24 24"  fill="none"  stroke="#BC955C"  stroke-width="1.5"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-heart-handshake"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" /><path d="M12 6l-3.293 3.293a1 1 0 0 0 0 1.414l.543 .543c.69 .69 1.81 .69 2.5 0l1 -1a3.182 3.182 0 0 1 4.5 0l2.25 2.25" /><path d="M12.5 15.5l2 2" /><path d="M15 13l2 2" /></svg> Responsive </a></li>
+                                            </ul>
+                                        </div>
+
+                                        <ul class="list-group list-group-horizontal d-flex w-100 my-4">
+                                            <li class="list-group-item border-0 p-0 flex-fill">
+                                                <a href="#!" class="btn btn-default border-0 py-2 px-2 font-15 fw-700 text-capitalize rounded-pill btn-primary w-100" style="background: #256BD3;">
+                                                    <img src="images/call-cta.png" class="w-100">
+                                                </a>
+                                            </li>
+                                            <li class="list-group-item border-0 py-0 flex-fill">
+                                                <a href="#!" class="btn btn-default border-0 py-2 px-2 font-15 fw-700 text-capitalize rounded-pill btn-primary w-100" style="background: #25D366;">
+                                                    <img src="images/whatsapp-cta.png" class="w-100">
+                                                </a>
+                                            </li>
+                                            <li class="list-group-item border-0 p-0 flex-fill">
+                                                <a href="#!" class="btn btn-default border-0 py-2 px-2 font-15 fw-700 text-capitalize rounded-pill btn-primary w-100" style="background: #D32528;">
+                                                    <img src="images/email-cta.png" class="w-100">
+                                                </a>
+                                            </li>
+                                            <!-- <li class="list-group-item border-0 p-0 flex-fill">
+                                                <a href="#!" class="btn btn-default border-0 py-2 px-2 font-15 fw-700 text-capitalize rounded-pill btn-primary w-100" style="background: #256BD3;">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="me-1">
+                                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                                        <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
+                                                    </svg> 
+                                                    Call
+                                                </a>
+                                            </li>
+                                            <li class="list-group-item border-0 py-0 flex-fill">
+                                                <a href="#!" class="btn btn-default border-0 py-2 px-2 font-15 fw-700 text-capitalize rounded-pill btn-primary w-100" style="background: #25D366;">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="me-1">
+                                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                                        <path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" />
+                                                        <path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1" />
+                                                    </svg> 
+                                                    WhatsApp
+                                                </a>
+                                            </li>
+                                            <li class="list-group-item border-0 p-0 flex-fill">
+                                                <a href="#!" class="btn btn-default border-0 py-2 px-2 font-15 fw-700 text-capitalize rounded-pill btn-primary w-100" style="background: #D32528;">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="me-1">
+                                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                                        <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z" />
+                                                        <path d="M3 7l9 6l9 -6" />
+                                                    </svg> 
+                                                    Email
+                                                </a>
+                                            </li> -->
+                                        </ul>
+
+                                        <a href="executive-detail.html" class="btn btn-default p-3 bg-light text-blue fw-600 d-block rounded-pill text-capitalize font-18 mb-4">
+                                            view all properties
+                                        </a>
+
+                                        <div class="d-block">
+                                            <h4 class="font-20 fw-700 text-start text-black m-0 mt-5">Excusive Properties </h4>
+                                            <div class="row border-bottom py-4">
+                                                <div class="col-xxl-5 col-xl-5 col-lg-5 col-md-5 col-sm-3 col-xs-3 col-3">
+                                                    <a href="#!" class="d-block">
+                                                        <img src="images/dar-al-salam.jpg" class="w-100 rounded-3" alt="" title="">
+                                                    </a>
+                                                </div>
+                                                <div class="col-xxl-7 col-xl-7 col-lg-7 col-md-7 col-sm-6 col-xs-6 col-6 ps-0">
+                                                    <a class="text-decoration-none" href="#!">
+                                                        <h4 class="font-18 fw-700 text-start text-black">Dar al salam </h4>
+                                                        <p class="font-14 text-gray">View building amenities, service charges and more</p>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="row border-bottom py-4">
+                                                <div class="col-xxl-5 col-xl-5 col-lg-5 col-md-5 col-sm-3 col-xs-3 col-3">
+                                                    <a href="#!" class="d-block">
+                                                        <img src="images/api-tower.jpg" class="w-100 rounded-3" alt="" title="">
+                                                    </a>
+                                                </div>
+                                                <div class="col-xxl-7 col-xl-7 col-lg-7 col-md-7 col-sm-6 col-xs-6 col-6 ps-0">
+                                                    <a class="text-decoration-none" href="#!">
+                                                        <h4 class="font-18 fw-700 text-start text-black">API tower </h4>
+                                                        <p class="font-14 text-gray">See the community attractions and lifestyle </p>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </div>
+
+
+                                        <div class="d-block">
+                                            <h4 class="font-20 fw-700 text-start text-black mt-5 my-3">Useful Links </h4>
+                                            <ul class="list-group font-16 border-0">
+                                              <li class="list-group-item border-0 ps-0 text-decoration-underline "><a class="text-gray" href="#!" title="">Properties for sale in Dubai </a></li>
+                                              <li class="list-group-item border-0 ps-0 text-decoration-underline "><a class="text-gray" href="#!" title="">Properties for sale in Dubai Marina
+</a></li>
+                                              <li class="list-group-item border-0 ps-0 text-decoration-underline "><a class="text-gray" href="#!" title="">Properties for sale in Marina Wharf
+</a></li>
+                                              <li class="list-group-item border-0 ps-0 text-decoration-underline "><a class="text-gray" href="#!" title="">2 Bedroom Apartments for sale in Dubai
+</a></li>
+                                              <li class="list-group-item border-0 ps-0 text-decoration-underline "><a class="text-gray" href="#!" title="">2 Bedroom Apartments for sale in Dubai Marina
+</a></li>
+                                              <li class="list-group-item border-0 ps-0 text-decoration-underline "><a class="text-gray" href="#!" title="">2 Bedroom Apartments for sale in Marina Wharf</a></li>
+                                            </ul>
+                                        </div>
+
+
+
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+
+                <!-- ! Property details end -->
+
+                <!-- ! interest form start -->
+
+                <div class="dv_register_interest">
+                    <div class="container">
+                        <h4 class="dv_heading text-center font-md-30 font-xs-20 mt-sm-0">Register your interest </h4>
+                        <p class="dv_head_para mb-5 mb-xs-20 text-center w-md-100 mb-5 font-sm-20 font-xs-18">Book a self-viewing today and let us help you find your perfect home. </p>
+
+                        <div class="bg-light p-4">
+                            <div class="row">
+                                <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6 col-sm-6 col-xs-12 col-12 mb-4">
+                                    <input type="text" class="form-control bg-white border-0 rounded-0 font-20 font-xs-16 px-4 py-0 h-70px placeholder-black" placeholder="First Name" name="">
+                                </div>
+                                <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6 col-sm-6 col-xs-12 col-12 mb-4">
+                                    <input type="text" class="form-control bg-white border-0 rounded-0 font-20 font-xs-16 px-4 py-0 h-70px placeholder-black" placeholder="Last Name" name="">
+                                </div>
+                                <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6 col-sm-6 col-xs-12 col-12 mb-4">
+                                    <input type="text" class="form-control bg-white border-0 rounded-0 font-20 font-xs-16 px-4 py-0 h-70px placeholder-black" placeholder="Phono no" name="">
+                                </div>
+                                <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6 col-sm-6 col-xs-12 col-12 mb-4">
+                                    <input type="text" class="form-control bg-white border-0 rounded-0 font-20 font-xs-16 px-4 py-0 h-70px placeholder-black" placeholder="Email address" name="">
+                                </div>
+                                <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6 col-sm-6 col-xs-12 col-12 mb-4">
+                                    <select class="form-control bg-white border-0 rounded-0 font-20 font-xs-16 px-4 py-0 h-70px dropdown-arrow cursor-pointer">
+                                        <option>Choose Property</option>
+                                        <option>Saraya Plaza</option>
+                                        <option>Bu haleeba Plaza</option>
+                                        <option>K6 </option>
+                                    </select>
+                                </div>
+                                <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6 col-sm-6 col-xs-12 col-12 mb-4">
+                                    <select class="form-control bg-white border-0 rounded-0 font-20 font-xs-16 px-4 py-0 h-70px placeholder-black dropdown-arrow cursor-pointer">
+                                        <option>No of Bedroom</option>
+                                        <option>1 BHK </option>
+                                        <option>2 BHK </option>
+                                        <option>3 BHK </option>
+                                        <option>4 BHK </option>
+                                        <option>5 BHK </option>
+                                        <option>Studio </option>
+                                    </select>
+                                </div>
+                                <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6 col-sm-6 col-xs-12 col-12 mb-4">
+                                    <input type="text" class="form-control bg-white border-0 rounded-0 font-20 font-xs-16 px-4 py-0 h-70px placeholder-black calendar-arrow" placeholder="Date" name="">
+                                </div>
+                                <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6 col-sm-6 col-xs-12 col-12 mb-4">
+                                    <select class="form-control bg-white border-0 rounded-0 font-20 font-xs-16 px-4 py-0 h-70px placeholder-black dropdown-arrow cursor-pointer">
+                                        <option>Preferred time </option>
+                                        <option>Morning 8 AM to 12 PM </option>
+                                        <option>Afternoon 12 PM to 4 PM </option>
+                                        <option>Evening 4 PM to 8 PM </option>
+                                    </select>
+                                </div>
+                                <div class="col-xxl-12 col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 mb-4 text-start">
+                                    <div class="input-group bg-none ps-5">
+                                        <span class="input-group-text bg-none p-0 border-0 rounded-0 position-absolute start-0">
+                                            <input class="form-check-input p-2 me-3 border-black" type="checkbox" id="term1">
+                                        </span>
+                                        <label for="term1" class="font-18 font-xs-13"> I hereby consent to the processing of the personal data that I have provided and declare my agreement with the Privacy Policy </label>
+                                    </div>
+                                </div>
+                                <div class="col-xxl-12 col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 mb-4 text-start">
+                                    <div class="input-group bg-none ps-5">
+                                        <span class="input-group-text bg-none p-0 border-0 rounded-0 position-absolute start-0">
+                                            <input class="form-check-input p-2 me-3 border-black" type="checkbox" id="term2">
+                                        </span>
+                                        <label for="term2" class="font-18 font-xs-13">I hereby consent to receive marketing communications from Orville real estate and its affiliated companies about its products and services via email, SMS, phone call, direct mail and social media platforms in accordance with our Data Privacy Notice. I understand I can unsubscribe from any mailings at any time by following the instructions in the messages I received from Orville real estate.</label>
+                                    </div>
+                                </div>
+                                <div class="col-xxl-12 col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 mb-4 text-center my-3">
+                                    <a href="#!" class="btn btn-default bg-gold text-white text-uppercase m-auto rounded-pill px-5 py-2 font-18 fw-700 bg-blue-hover">Submit enquiry</a>
+                                </div>
+                                <div class="col-xxl-12 col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 mb-4 text-start">
+                                    <h4 class="text-xxl-start text-xl-start text-lg-start text-md-cente font-20 font-md-18 font-xs-16 mt-sm-0 mb-xs-20 d-block text-transform-none fw-700">Terms & Conditions</h4>
+                                    <ul class="m-0 font-18 font-xs-13">
+                                        <li>
+                                        The promotion is for a limited time and can be stopped at the Landlord discretion, without giving prior notice 
+                                        </li>
+                                        <li>
+                                        Submission of all mandatory documents required to qualify the prospective tenant is necessary.
+                                        </li>
+                                        <li>
+                                        Financial criteria of the prospective client to be met as per company policy.
+                                        </li>
+                                        <li>
+                                        All prospective clients would need to have their Profile approved prior to booking of unit.
+                                        </li>
+                                        <li>
+                                        Approval or rejection of a prospective client's profile is strictly at the Landlord's discretion. 
+                                        </li>
+                                        <li>
+                                        This offer is applicable for new tenants only.
+                                        </li>
+                                        <li>
+                                        This offer is only valid on selected unit and properties.
+                                        </li>
+                                    </ul>
+                                    </p>
+                                </div>
+                                <div class="col-xxl-12 col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12 mb-4 text-start">
+                                    <h4 class="text-xxl-start text-xl-start text-lg-start text-md-cente font-20 font-md-18 font-xs-16 mt-sm-0 mb-xs-20 d-block text-transform-none fw-700">Required documents </h4>
+                                    <ul class="m-0 font-18 font-xs-13">
+                                        <li>
+                                            Original documents would be required for verification as and when needed.
+                                        </li>
+                                        <li>
+                                            Valid Emirates ID copy
+                                        </li>
+                                        <li>
+                                            3 months bank statement / salary certificate / MOL contract
+                                        </li>
+                                        <li>
+                                            Valid passport copy with visa page
+                                        </li>
+                                    </ul>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+
+                <!-- ! interest form end -->
+
+
+
+                <!-- ! apartment in saraya plaza start -->
+
+                <div class="dv_apartment_from_building">
+                    <div class="container">
+                        <h4 class="dv_heading mb-4 text-start font-md-30 font-sm-24 font-xs-20 mt-sm-0">Apartments for Rent in Saraya Plaza </h4>
+                        <div class="swiper apartment_building pt-4 mb-md-20 mb-sm-20 mb-xs-20">
+                            <div class="swiper-wrapper">
+                              <div class="swiper-slide">
+                                <div class="dv_building_apartment">
+                                    <img src="images/building-listing.jpg" class="w-100 rounded-top-4">
+                                    <div class="dv_apartment_detail p-3 border border-top-0 rounded-bottom-4">
+                                        <div class="dv_apart_price font-22 mb-2 fw-700">
+                                            AED 17,345 <span class="font-15 font-md-14 font-sm-14 font-xs-12 ms-2 text-gray fw-400">Monthly</span>
+                                        </div>
+                                        <div class="text-gray font-18 dv_apart_address">
+                                            Al Saraya Plaza, Al Rigga, Dubai
+                                        </div>
+                                        <div class="d-flex w-100 mt-4 mb-2 w-100 text-blue text-truncate text-nowrap overflow-auto">
+                                            <ul class="list-group list-group-horizontal border-0 w-100 gap-xs-4 gap-sm-3 gap-2">
+                                                 <li class="list-group-item border-0 p-0 flex-fill text-start">
+                                                    <svg class="me-2" width="24" height="16" viewBox="0 0 18 10" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M3.06055 2.36455C3.06055 2.80428 3.23523 3.226 3.54616 3.53693C3.8571 3.84787 4.27882 4.02255 4.71855 4.02255C5.15828 4.02255 5.58 3.84787 5.89093 3.53693C6.20187 3.226 6.37655 2.80428 6.37655 2.36455C6.37655 1.92482 6.20187 1.5031 5.89093 1.19216C5.58 0.881225 5.15828 0.706543 4.71855 0.706543C4.27882 0.706543 3.8571 0.881225 3.54616 1.19216C3.23523 1.5031 3.06055 1.92482 3.06055 2.36455Z" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M17.1542 8.99653V6.50952H0.574219" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M0.574219 1.53552V8.99654" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M8.86426 6.50951H17.1543V4.85151C17.1543 4.19191 16.8923 3.55933 16.4258 3.09293C15.9594 2.62652 15.3269 2.3645 14.6673 2.3645H8.86426V6.50951Z" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> </svg> 2 Bedroom
+                                                 </li>
+                                                 <li class="list-group-item border-0 p-0 flex-fill text-start">
+                                                    <svg class="me-2" width="18" height="18" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M1.70888 8.85156H14.9729C15.1928 8.85156 15.4036 8.9389 15.5591 9.09437C15.7146 9.24984 15.8019 9.4607 15.8019 9.68056V12.1676C15.8019 13.047 15.4525 13.8905 14.8307 14.5123C14.2088 15.1342 13.3654 15.4836 12.4859 15.4836H4.19589C3.31643 15.4836 2.47299 15.1342 1.85112 14.5123C1.22925 13.8905 0.879883 13.047 0.879883 12.1676V9.68056C0.879883 9.4607 0.967224 9.24984 1.12269 9.09437C1.27816 8.9389 1.48902 8.85156 1.70888 8.85156Z" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M3.36719 8.85152V3.04851C3.36719 2.60878 3.54187 2.18706 3.85281 1.87612C4.16374 1.56518 4.58546 1.3905 5.02519 1.3905H7.5122V3.25576" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M1.70898 16.3126L2.53799 15.0691" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M14.9726 16.3126L14.1436 15.0691" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> </svg> 3 Washroom
+                                                 </li>
+                                                 <li class="list-group-item border-0 p-0 flex-fill text-start">
+                                                    <svg class="me-2" width="18" height="18" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M10.4736 1.2196H13.7896V4.53561" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M8.81641 6.19361L13.7904 1.2196" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M3.84237 14.4836H0.526367V11.1676" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M0.526367 14.4835L5.50038 9.50952" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M10.4736 14.4836H13.7896V11.1676" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M8.81641 9.50952L13.7904 14.4835" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M3.84237 1.2196H0.526367V4.53561" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M0.526367 1.2196L5.50038 6.19361" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> </svg> 1234 sq. ft
+                                                 </li>
+                                            </ul>
+                                        </div>
+                                        <div class="d-block w-100">
+                                            <ul class="list-group list-group-horizontal border-0 w-100">
+                                                <li class="list-group-item border-0 flex-fill text-center ps-0">
+                                                    <a class="d-flex align-items-center justify-content-center bg-light text-black text-decoration-none rounded-pill py-xxl-2 py-xl-2 py-lg-2 py-md-2 py-sm-3 py-xs-3 py-3" href="#!">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="d-block">
+                                                            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                                            <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2"/>
+                                                        </svg> 
+                                                        <span class="d-xxl-block d-xl-block d-lg-block d-md-block d-none ms-2">Call</span>
+                                                    </a>
+                                                </li>
+                                                <li class="list-group-item border-0 flex-fill text-center ps-0">
+                                                    <a class="d-flex align-items-center justify-content-center bg-light text-black text-decoration-none rounded-pill py-xxl-2 py-xl-2 py-lg-2 py-md-2 py-sm-3 py-xs-3 py-3" href="#!">
+                                                        <svg  xmlns="http://www.w3.org/2000/svg"  width="18"  height="18"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="1.5"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-whatsapp"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" /><path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1" /></svg>
+                                                        <span class="d-xxl-block d-xl-block d-lg-block d-md-block d-none ms-2">WhatsApp </span>
+                                                    </a>
+                                                </li>
+                                                <li class="list-group-item border-0 flex-fill text-center ps-0">
+                                                    <a class="d-flex align-items-center justify-content-center bg-light text-black text-decoration-none rounded-pill py-xxl-2 py-xl-2 py-lg-2 py-md-2 py-sm-3 py-xs-3 py-3" href="#!">
+                                                        <svg  xmlns="http://www.w3.org/2000/svg"  width="18"  height="18"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="1.5"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-mail"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z" /><path d="M3 7l9 6l9 -6" /></svg>
+                                                        <span class="d-xxl-block d-xl-block d-lg-block d-md-block d-none ms-2">Email </span>
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                              </div>
+                              <div class="swiper-slide">
+                                <div class="dv_building_apartment">
+                                    <img src="images/building-listing.jpg" class="w-100 rounded-top-4">
+                                    <div class="dv_apartment_detail p-3 border border-top-0 rounded-bottom-4">
+                                        <div class="dv_apart_price font-22 mb-2 fw-700">
+                                            AED 17,345 <span class="font-15 font-md-14 font-sm-14 font-xs-12 ms-2 text-gray fw-400">Monthly</span>
+                                        </div>
+                                        <div class="text-gray font-18 dv_apart_address">
+                                            Al Saraya Plaza, Al Rigga, Dubai
+                                        </div>
+                                        <div class="d-flex w-100 mt-4 mb-2 w-100 text-blue text-truncate text-nowrap overflow-auto">
+                                            <ul class="list-group list-group-horizontal border-0 w-100 gap-xs-4 gap-sm-3 gap-2">
+                                                 <li class="list-group-item border-0 p-0 flex-fill text-start">
+                                                    <svg class="me-2" width="24" height="16" viewBox="0 0 18 10" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M3.06055 2.36455C3.06055 2.80428 3.23523 3.226 3.54616 3.53693C3.8571 3.84787 4.27882 4.02255 4.71855 4.02255C5.15828 4.02255 5.58 3.84787 5.89093 3.53693C6.20187 3.226 6.37655 2.80428 6.37655 2.36455C6.37655 1.92482 6.20187 1.5031 5.89093 1.19216C5.58 0.881225 5.15828 0.706543 4.71855 0.706543C4.27882 0.706543 3.8571 0.881225 3.54616 1.19216C3.23523 1.5031 3.06055 1.92482 3.06055 2.36455Z" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M17.1542 8.99653V6.50952H0.574219" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M0.574219 1.53552V8.99654" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M8.86426 6.50951H17.1543V4.85151C17.1543 4.19191 16.8923 3.55933 16.4258 3.09293C15.9594 2.62652 15.3269 2.3645 14.6673 2.3645H8.86426V6.50951Z" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> </svg> 2 Bedroom
+                                                 </li>
+                                                 <li class="list-group-item border-0 p-0 flex-fill text-start">
+                                                    <svg class="me-2" width="18" height="18" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M1.70888 8.85156H14.9729C15.1928 8.85156 15.4036 8.9389 15.5591 9.09437C15.7146 9.24984 15.8019 9.4607 15.8019 9.68056V12.1676C15.8019 13.047 15.4525 13.8905 14.8307 14.5123C14.2088 15.1342 13.3654 15.4836 12.4859 15.4836H4.19589C3.31643 15.4836 2.47299 15.1342 1.85112 14.5123C1.22925 13.8905 0.879883 13.047 0.879883 12.1676V9.68056C0.879883 9.4607 0.967224 9.24984 1.12269 9.09437C1.27816 8.9389 1.48902 8.85156 1.70888 8.85156Z" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M3.36719 8.85152V3.04851C3.36719 2.60878 3.54187 2.18706 3.85281 1.87612C4.16374 1.56518 4.58546 1.3905 5.02519 1.3905H7.5122V3.25576" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M1.70898 16.3126L2.53799 15.0691" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M14.9726 16.3126L14.1436 15.0691" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> </svg> 3 Washroom
+                                                 </li>
+                                                 <li class="list-group-item border-0 p-0 flex-fill text-start">
+                                                    <svg class="me-2" width="18" height="18" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M10.4736 1.2196H13.7896V4.53561" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M8.81641 6.19361L13.7904 1.2196" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M3.84237 14.4836H0.526367V11.1676" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M0.526367 14.4835L5.50038 9.50952" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M10.4736 14.4836H13.7896V11.1676" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M8.81641 9.50952L13.7904 14.4835" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M3.84237 1.2196H0.526367V4.53561" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M0.526367 1.2196L5.50038 6.19361" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> </svg> 1234 sq. ft
+                                                 </li>
+                                            </ul>
+                                        </div>
+                                        <div class="d-block w-100">
+                                            <ul class="list-group list-group-horizontal border-0 w-100">
+                                                <li class="list-group-item border-0 flex-fill text-center ps-0">
+                                                    <a class="d-flex align-items-center justify-content-center bg-light text-black text-decoration-none rounded-pill py-xxl-2 py-xl-2 py-lg-2 py-md-2 py-sm-3 py-xs-3 py-3" href="#!">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="d-block">
+                                                            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                                            <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2"/>
+                                                        </svg> 
+                                                        <span class="d-xxl-block d-xl-block d-lg-block d-md-block d-none ms-2">Call</span>
+                                                    </a>
+                                                </li>
+                                                <li class="list-group-item border-0 flex-fill text-center ps-0">
+                                                    <a class="d-flex align-items-center justify-content-center bg-light text-black text-decoration-none rounded-pill py-xxl-2 py-xl-2 py-lg-2 py-md-2 py-sm-3 py-xs-3 py-3" href="#!">
+                                                        <svg  xmlns="http://www.w3.org/2000/svg"  width="18"  height="18"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="1.5"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-whatsapp"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" /><path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1" /></svg>
+                                                        <span class="d-xxl-block d-xl-block d-lg-block d-md-block d-none ms-2">WhatsApp </span>
+                                                    </a>
+                                                </li>
+                                                <li class="list-group-item border-0 flex-fill text-center ps-0">
+                                                    <a class="d-flex align-items-center justify-content-center bg-light text-black text-decoration-none rounded-pill py-xxl-2 py-xl-2 py-lg-2 py-md-2 py-sm-3 py-xs-3 py-3" href="#!">
+                                                        <svg  xmlns="http://www.w3.org/2000/svg"  width="18"  height="18"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="1.5"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-mail"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z" /><path d="M3 7l9 6l9 -6" /></svg>
+                                                        <span class="d-xxl-block d-xl-block d-lg-block d-md-block d-none ms-2">Email </span>
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                              </div>
+                              <div class="swiper-slide">
+                                <div class="dv_building_apartment">
+                                    <img src="images/building-listing.jpg" class="w-100 rounded-top-4">
+                                    <div class="dv_apartment_detail p-3 border border-top-0 rounded-bottom-4">
+                                        <div class="dv_apart_price font-22 mb-2 fw-700">
+                                            AED 17,345 <span class="font-15 font-md-14 font-sm-14 font-xs-12 ms-2 text-gray fw-400">Monthly</span>
+                                        </div>
+                                        <div class="text-gray font-18 dv_apart_address">
+                                            Al Saraya Plaza, Al Rigga, Dubai
+                                        </div>
+                                        <div class="d-flex w-100 mt-4 mb-2 w-100 text-blue text-truncate text-nowrap overflow-auto">
+                                            <ul class="list-group list-group-horizontal border-0 w-100 gap-xs-4 gap-sm-3 gap-2">
+                                                 <li class="list-group-item border-0 p-0 flex-fill text-start">
+                                                    <svg class="me-2" width="24" height="16" viewBox="0 0 18 10" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M3.06055 2.36455C3.06055 2.80428 3.23523 3.226 3.54616 3.53693C3.8571 3.84787 4.27882 4.02255 4.71855 4.02255C5.15828 4.02255 5.58 3.84787 5.89093 3.53693C6.20187 3.226 6.37655 2.80428 6.37655 2.36455C6.37655 1.92482 6.20187 1.5031 5.89093 1.19216C5.58 0.881225 5.15828 0.706543 4.71855 0.706543C4.27882 0.706543 3.8571 0.881225 3.54616 1.19216C3.23523 1.5031 3.06055 1.92482 3.06055 2.36455Z" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M17.1542 8.99653V6.50952H0.574219" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M0.574219 1.53552V8.99654" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M8.86426 6.50951H17.1543V4.85151C17.1543 4.19191 16.8923 3.55933 16.4258 3.09293C15.9594 2.62652 15.3269 2.3645 14.6673 2.3645H8.86426V6.50951Z" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> </svg> 2 Bedroom
+                                                 </li>
+                                                 <li class="list-group-item border-0 p-0 flex-fill text-start">
+                                                    <svg class="me-2" width="18" height="18" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M1.70888 8.85156H14.9729C15.1928 8.85156 15.4036 8.9389 15.5591 9.09437C15.7146 9.24984 15.8019 9.4607 15.8019 9.68056V12.1676C15.8019 13.047 15.4525 13.8905 14.8307 14.5123C14.2088 15.1342 13.3654 15.4836 12.4859 15.4836H4.19589C3.31643 15.4836 2.47299 15.1342 1.85112 14.5123C1.22925 13.8905 0.879883 13.047 0.879883 12.1676V9.68056C0.879883 9.4607 0.967224 9.24984 1.12269 9.09437C1.27816 8.9389 1.48902 8.85156 1.70888 8.85156Z" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M3.36719 8.85152V3.04851C3.36719 2.60878 3.54187 2.18706 3.85281 1.87612C4.16374 1.56518 4.58546 1.3905 5.02519 1.3905H7.5122V3.25576" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M1.70898 16.3126L2.53799 15.0691" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M14.9726 16.3126L14.1436 15.0691" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> </svg> 3 Washroom
+                                                 </li>
+                                                 <li class="list-group-item border-0 p-0 flex-fill text-start">
+                                                    <svg class="me-2" width="18" height="18" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M10.4736 1.2196H13.7896V4.53561" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M8.81641 6.19361L13.7904 1.2196" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M3.84237 14.4836H0.526367V11.1676" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M0.526367 14.4835L5.50038 9.50952" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M10.4736 14.4836H13.7896V11.1676" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M8.81641 9.50952L13.7904 14.4835" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M3.84237 1.2196H0.526367V4.53561" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M0.526367 1.2196L5.50038 6.19361" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> </svg> 1234 sq. ft
+                                                 </li>
+                                            </ul>
+                                        </div>
+                                        <div class="d-block w-100">
+                                            <ul class="list-group list-group-horizontal border-0 w-100">
+                                                <li class="list-group-item border-0 flex-fill text-center ps-0">
+                                                    <a class="d-flex align-items-center justify-content-center bg-light text-black text-decoration-none rounded-pill py-xxl-2 py-xl-2 py-lg-2 py-md-2 py-sm-3 py-xs-3 py-3" href="#!">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="d-block">
+                                                            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                                            <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2"/>
+                                                        </svg> 
+                                                        <span class="d-xxl-block d-xl-block d-lg-block d-md-block d-none ms-2">Call</span>
+                                                    </a>
+                                                </li>
+                                                <li class="list-group-item border-0 flex-fill text-center ps-0">
+                                                    <a class="d-flex align-items-center justify-content-center bg-light text-black text-decoration-none rounded-pill py-xxl-2 py-xl-2 py-lg-2 py-md-2 py-sm-3 py-xs-3 py-3" href="#!">
+                                                        <svg  xmlns="http://www.w3.org/2000/svg"  width="18"  height="18"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="1.5"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-whatsapp"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" /><path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1" /></svg>
+                                                        <span class="d-xxl-block d-xl-block d-lg-block d-md-block d-none ms-2">WhatsApp </span>
+                                                    </a>
+                                                </li>
+                                                <li class="list-group-item border-0 flex-fill text-center ps-0">
+                                                    <a class="d-flex align-items-center justify-content-center bg-light text-black text-decoration-none rounded-pill py-xxl-2 py-xl-2 py-lg-2 py-md-2 py-sm-3 py-xs-3 py-3" href="#!">
+                                                        <svg  xmlns="http://www.w3.org/2000/svg"  width="18"  height="18"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="1.5"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-mail"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z" /><path d="M3 7l9 6l9 -6" /></svg>
+                                                        <span class="d-xxl-block d-xl-block d-lg-block d-md-block d-none ms-2">Email </span>
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                              </div>
+                              <div class="swiper-slide">
+                                <div class="dv_building_apartment">
+                                    <img src="images/building-listing.jpg" class="w-100 rounded-top-4">
+                                    <div class="dv_apartment_detail p-3 border border-top-0 rounded-bottom-4">
+                                        <div class="dv_apart_price font-22 mb-2 fw-700">
+                                            AED 17,345 <span class="font-15 font-md-14 font-sm-14 font-xs-12 ms-2 text-gray fw-400">Monthly</span>
+                                        </div>
+                                        <div class="text-gray font-18 dv_apart_address">
+                                            Al Saraya Plaza, Al Rigga, Dubai
+                                        </div>
+                                        <div class="d-flex w-100 mt-4 mb-2 w-100 text-blue text-truncate text-nowrap overflow-auto">
+                                            <ul class="list-group list-group-horizontal border-0 w-100 gap-xs-4 gap-sm-3 gap-2">
+                                                 <li class="list-group-item border-0 p-0 flex-fill text-start">
+                                                    <svg class="me-2" width="24" height="16" viewBox="0 0 18 10" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M3.06055 2.36455C3.06055 2.80428 3.23523 3.226 3.54616 3.53693C3.8571 3.84787 4.27882 4.02255 4.71855 4.02255C5.15828 4.02255 5.58 3.84787 5.89093 3.53693C6.20187 3.226 6.37655 2.80428 6.37655 2.36455C6.37655 1.92482 6.20187 1.5031 5.89093 1.19216C5.58 0.881225 5.15828 0.706543 4.71855 0.706543C4.27882 0.706543 3.8571 0.881225 3.54616 1.19216C3.23523 1.5031 3.06055 1.92482 3.06055 2.36455Z" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M17.1542 8.99653V6.50952H0.574219" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M0.574219 1.53552V8.99654" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M8.86426 6.50951H17.1543V4.85151C17.1543 4.19191 16.8923 3.55933 16.4258 3.09293C15.9594 2.62652 15.3269 2.3645 14.6673 2.3645H8.86426V6.50951Z" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> </svg> 2 Bedroom
+                                                 </li>
+                                                 <li class="list-group-item border-0 p-0 flex-fill text-start">
+                                                    <svg class="me-2" width="18" height="18" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M1.70888 8.85156H14.9729C15.1928 8.85156 15.4036 8.9389 15.5591 9.09437C15.7146 9.24984 15.8019 9.4607 15.8019 9.68056V12.1676C15.8019 13.047 15.4525 13.8905 14.8307 14.5123C14.2088 15.1342 13.3654 15.4836 12.4859 15.4836H4.19589C3.31643 15.4836 2.47299 15.1342 1.85112 14.5123C1.22925 13.8905 0.879883 13.047 0.879883 12.1676V9.68056C0.879883 9.4607 0.967224 9.24984 1.12269 9.09437C1.27816 8.9389 1.48902 8.85156 1.70888 8.85156Z" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M3.36719 8.85152V3.04851C3.36719 2.60878 3.54187 2.18706 3.85281 1.87612C4.16374 1.56518 4.58546 1.3905 5.02519 1.3905H7.5122V3.25576" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M1.70898 16.3126L2.53799 15.0691" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M14.9726 16.3126L14.1436 15.0691" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> </svg> 3 Washroom
+                                                 </li>
+                                                 <li class="list-group-item border-0 p-0 flex-fill text-start">
+                                                    <svg class="me-2" width="18" height="18" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M10.4736 1.2196H13.7896V4.53561" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M8.81641 6.19361L13.7904 1.2196" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M3.84237 14.4836H0.526367V11.1676" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M0.526367 14.4835L5.50038 9.50952" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M10.4736 14.4836H13.7896V11.1676" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M8.81641 9.50952L13.7904 14.4835" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M3.84237 1.2196H0.526367V4.53561" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> <path d="M0.526367 1.2196L5.50038 6.19361" stroke="#BC955C" stroke-width="1.03625" stroke-linecap="round" stroke-linejoin="round"/> </svg> 1234 sq. ft
+                                                 </li>
+                                            </ul>
+                                        </div>
+                                        <div class="d-block w-100">
+                                            <ul class="list-group list-group-horizontal border-0 w-100">
+                                                <li class="list-group-item border-0 flex-fill text-center ps-0">
+                                                    <a class="d-flex align-items-center justify-content-center bg-light text-black text-decoration-none rounded-pill py-xxl-2 py-xl-2 py-lg-2 py-md-2 py-sm-3 py-xs-3 py-3" href="#!">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="d-block">
+                                                            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                                            <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2"/>
+                                                        </svg> 
+                                                        <span class="d-xxl-block d-xl-block d-lg-block d-md-block d-none ms-2">Call</span>
+                                                    </a>
+                                                </li>
+                                                <li class="list-group-item border-0 flex-fill text-center ps-0">
+                                                    <a class="d-flex align-items-center justify-content-center bg-light text-black text-decoration-none rounded-pill py-xxl-2 py-xl-2 py-lg-2 py-md-2 py-sm-3 py-xs-3 py-3" href="#!">
+                                                        <svg  xmlns="http://www.w3.org/2000/svg"  width="18"  height="18"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="1.5"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-whatsapp"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" /><path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1" /></svg>
+                                                        <span class="d-xxl-block d-xl-block d-lg-block d-md-block d-none ms-2">WhatsApp </span>
+                                                    </a>
+                                                </li>
+                                                <li class="list-group-item border-0 flex-fill text-center ps-0">
+                                                    <a class="d-flex align-items-center justify-content-center bg-light text-black text-decoration-none rounded-pill py-xxl-2 py-xl-2 py-lg-2 py-md-2 py-sm-3 py-xs-3 py-3" href="#!">
+                                                        <svg  xmlns="http://www.w3.org/2000/svg"  width="18"  height="18"  viewBox="0 0 24 24"  fill="none"  stroke="currentColor"  stroke-width="1.5"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-mail"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z" /><path d="M3 7l9 6l9 -6" /></svg>
+                                                        <span class="d-xxl-block d-xl-block d-lg-block d-md-block d-none ms-2">Email </span>
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                              </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ! apartment in saraya plaza end -->
+
+
+
+                <!--! App Download Start -->
+
+                <section class="dv_app_download mt-5">
+                    <div class="container">
+                        <!-- <div class="d-xxl-block d-xl-block d-lg-block d-none w-100" style="height: 40px;"></div> -->
+                        <div class="row bg-gray-light py-xxl-0 py-xl-0 py-lg-0 py-md-5 px-xxl-5 px-xl-5 px-lg-5 px-md-0">
+                            <div class="col-xxl-8 col-xl-8 col-lg-8 col-md-12 col-sm-12 col-xs-12 col-12 d-flex flex-wrap align-items-center">
+                                <div class="pt-xxl-0 pt-xl-0 pt-lg-0 pt-5">
+                                    <h4 class="dv_heading text-xxl-start text-xl-start text-lg-start text-md-center text-sm-center text-xs-center text-center w-100 font-md-30 font-xs-20 mt-sm-0 mb-xs-20 d-block text-transform-none">Your Dream Property at Your Fingertips</h4>
+                                    <p class="dv_head_para text-xxl-start text-xl-start text-lg-start text-md-center mb-4">
+                                        Download our mobile app today for seamless property searches, instant updates, and expert assistance – all in one place!
+                                    </p>
+                                    <div class="d-xxl-inline d-xl-inline d-lg-inline d-flex justify-content-center w-100">
+                                        <ul class="list-group list-group-horizontal bg-transparent mt-5 mt-md-2 pb-xxl-0 pb-xl-0 pb-lg-0 pb-5">
+                                            <li class="list-group-item bg-transparent p-0 border-0 pe-4">
+                                                <a href="#!"><img class="w-100" src="images/android.png" alt="Download Android Orville Real Estate App" title="Download Android Orville Real Estate App" /></a>
+                                            </li>
+                                            <li class="list-group-item bg-transparent p-0 border-0">
+                                                <a href="#!"><img class="w-100" src="images/ios.png" alt="Download iOS Orville Real Estate App" title="Download iOS Orville Real Estate App" /></a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xxl-4 col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 col-12">
+                                <!-- <div class="d-xxl-none d-xl-none d-lg-none d-block d-block w-100" style="height: 100px;"></div> -->
+                                <img src="images/mobile-app.png" alt="Orville App download" title="Download the orville app" class="w-100 dv_download_app_img w-md-60 w-sm-80" />
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!--! App Download End -->
+            </div>
+            <!-- /.dv_content -->
+            <footer>
+                <div class="container">
+                    <div class="row justify-content-between">
+                        <div class="col-xxl-2 col-xl-2 col-lg-2 col-md-6 col-sm-12 col-xs-12 col-12 mb-xxl-0 mb-xl-0 mb-lg-0 mb-5">
+                            <div class="dv_footer_links">
+                                <h4>Adderss</h4>
+                                <p>5th floor, Bu haleeba Plaza, Al muraqabat road, Dubai, UAE</p>
+                                <ul>
+                                    <li><a href="#!">+971 5 123 4567</a></li>
+                                    <li><a href="#!">Contact@orvillerealestate.com</a></li>
+                                    <li><a href="#!">+971 51 852 5561</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-xxl-2 col-xl-2 col-lg-2 col-md-6 col-sm-12 col-xs-12 col-12 mb-xxl-0 mb-xl-0 mb-lg-0 mb-5">
+                            <div class="dv_footer_links">
+                                <h4>useful links</h4>
+                                <ul>
+            						<li><a href="about-us.html">About us</a></li>
+            						<li><a href="contact-us.html">Contact Us</a></li>
+            						<li><a href="privacy-policy.html">Privacy Policy </a></li>
+            						<li><a href="terms-conditions.html">Terms & Conditions </a></li>
+            					</ul>
+                            </div>
+                        </div>
+                        <div class="col-xxl-2 col-xl-2 col-lg-2 col-md-6 col-sm-12 col-xs-12 col-12 mb-xxl-0 mb-xl-0 mb-lg-0 mb-5">
+                            <div class="dv_footer_links">
+                                <h4>Locations </h4>
+                                <ul>
+                                    <li><a href="building-based-col.html">Dubai Downtown</a></li>
+                                    <li><a href="building-based-col.html">Al Rigga</a></li>
+                                    <li><a href="building-based-col.html">Al Muraqabat</a></li>
+                                    <li><a href="building-based-col.html">Al Barsha</a></li>
+                                    <li><a href="building-based-col.html">Sharjah</a></li>
+                                    <li><a href="building-based-col.html">Dubai creek</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-xxl-2 col-xl-2 col-lg-2 col-md-6 col-sm-12 col-xs-12 col-12 mb-xxl-0 mb-xl-0 mb-lg-0 mb-5">
+                            <div class="dv_footer_links">
+                                <h4>Buildings </h4>
+                                <ul>
+                                    <li><a href="building-based-col.html">Al Falasi Building</a></li>
+                                    <li><a href="building-based-col.html">Al Khaleej Building</a></li>
+                                    <li><a href="building-based-col.html">Al Widad Tower</a></li>
+                                    <li><a href="building-based-col.html">API Tower, Barsha</a></li>
+                                    <li><a href="building-based-col.html">Baks Building</a></li>
+                                    <li><a href="building-based-col.html">Noor Al Talib Building</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-xxl-2 col-xl-2 col-lg-2 col-md-6 col-sm-12 col-xs-12 col-12 mb-xxl-0 mb-xl-0 mb-lg-0 mb-5">
+                            <div class="dv_footer_links">
+                                <h4 class="text-blue d-xxl-block d-xl-block d-lg-block d-none">- </h4>
+                                <ul>
+                                     <li><a href="building-based-col.html">Al Murshaf Building</a></li>
+                                    <li><a href="building-based-col.html">Bu Haleeba Plaza</a></li>
+                                    <li><a href="building-based-col.html">Dar Al Salam Building</a></li>
+                                    <li><a href="building-based-col.html">Rania Building</a></li>
+                                    <li><a href="building-based-col.html">Shaikah Building</a></li>
+                                    <li><a href="building-based-col.html">Warqa Building</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <ul class="dv_social_icons">
+                            <li>
+                                <a href="#!"><img src="images/social/01.png" alt="" title="" /></a>
+                            </li>
+                            <li>
+                                <a href="#!"><img src="images/social/02.png" alt="" title="" /></a>
+                            </li>
+                            <li>
+                                <a href="#!"><img src="images/social/03.png" alt="" title="" /></a>
+                            </li>
+                            <li>
+                                <a href="#!"><img src="images/social/04.png" alt="" title="" /></a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="row">
+                        <p class="d-block text-center font-20 font-md-16 m-0 p-0">© 2025 Orville Real Estate. All Rights Reserved</p>
+                    </div>
+                </div>
+            </footer>
+            <!-- /footer -->
+        </div>
+
+        <div class="modal fade modal-bottom" id="allstartfilter" tabindex="-1" aria-labelledby="allstartfilterLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content border-0 rounded-top-5 rounded-bottom-0">
+                    <div class="modal-header">
+                        <h5 class="modal-title fw-700" id="allstartfilterLabel">Property Type </h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body p-0">
+                        <ul class="list-group border-0">
+                          <li class="list-group-item font-18 p-3 text-blue fw-600 border-0 border-bottom"><svg  xmlns="http://www.w3.org/2000/svg"  width="22"  height="22"  viewBox="0 0 24 24"  fill="#15375e"  class="me-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" /></svg> Rent</li>
+                          <li class="list-group-item text-gray font-18 p-3 border-0 border-bottom"><svg  xmlns="http://www.w3.org/2000/svg"  width="22"  height="22"  viewBox="0 0 24 24"  fill="#CDCDCD"  class="me-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" /></svg> Buy</li>
+                          <li class="list-group-item text-gray font-18 p-3 border-0 border-bottom"><svg  xmlns="http://www.w3.org/2000/svg"  width="22"  height="22"  viewBox="0 0 24 24"  fill="#CDCDCD"  class="me-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" /></svg> Commercial</li>
+                          <li class="list-group-item text-gray font-18 p-3 border-0 border-bottom"><svg  xmlns="http://www.w3.org/2000/svg"  width="22"  height="22"  viewBox="0 0 24 24"  fill="#CDCDCD"  class="me-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" /></svg> Residentials</li>
+                          <li class="list-group-item text-gray font-18 p-3 border-0 border-bottom"><svg  xmlns="http://www.w3.org/2000/svg"  width="22"  height="22"  viewBox="0 0 24 24"  fill="#CDCDCD"  class="me-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" /></svg> Warehouse</li>
+                          <li class="list-group-item text-gray font-18 p-3 border-0 border-bottom"><svg  xmlns="http://www.w3.org/2000/svg"  width="22"  height="22"  viewBox="0 0 24 24"  fill="#CDCDCD"  class="me-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" /></svg> Villas </li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer d-flex flex-wrap align-items-center w-100 p-0">
+                        <div class="row w-100">
+                            <div class="col-6">
+                                <button type="button" class="btn btn-default bg-light text-gray w-100 py-2 font-18 fw-600 mt-3 hover-bg-blue">Reset</button>
+                            </div>
+                            <div class="col-6">
+                                <button type="button" class="btn btn-default bg-blue text-white w-100 py-2 font-18 fw-600 mt-3 hover-bg-blue">Done</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade modal-bottom" id="mostrecent" tabindex="-1" aria-labelledby="mostrecentLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content border-0 rounded-top-5 rounded-bottom-0">
+                    <div class="modal-header">
+                        <h5 class="modal-title fw-700" id="mostrecentLabel">Filter </h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body p-0">
+                        <ul class="list-group border-0">
+                          <li class="list-group-item font-18 p-3 text-blue fw-600 border-0 border-bottom"><svg  xmlns="http://www.w3.org/2000/svg"  width="22"  height="22"  viewBox="0 0 24 24"  fill="#15375e"  class="me-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" /></svg> Popular</li>
+                          <li class="list-group-item text-gray font-18 p-3 border-0 border-bottom"><svg  xmlns="http://www.w3.org/2000/svg"  width="22"  height="22"  viewBox="0 0 24 24"  fill="#CDCDCD"  class="me-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" /></svg> Newest</li>
+                          <li class="list-group-item text-gray font-18 p-3 border-0 border-bottom"><svg  xmlns="http://www.w3.org/2000/svg"  width="22"  height="22"  viewBox="0 0 24 24"  fill="#CDCDCD"  class="me-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" /></svg> Lowest Price</li>
+                          <li class="list-group-item text-gray font-18 p-3 border-0 border-bottom"><svg  xmlns="http://www.w3.org/2000/svg"  width="22"  height="22"  viewBox="0 0 24 24"  fill="#CDCDCD"  class="me-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" /></svg> Highest Price</li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer d-flex flex-wrap align-items-center w-100 p-0">
+                        <div class="row w-100">
+                            <div class="col-6">
+                                <button type="button" class="btn btn-default bg-light text-gray w-100 py-2 font-18 fw-600 mt-3 hover-bg-blue">Reset</button>
+                            </div>
+                            <div class="col-6">
+                                <button type="button" class="btn btn-default bg-blue text-white w-100 py-2 font-18 fw-600 mt-3 hover-bg-blue">Done</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade modal-bottom" id="buildings" tabindex="-1" aria-labelledby="buildingsLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content border-0 rounded-top-5 rounded-bottom-0">
+                    <div class="modal-header">
+                        <h5 class="modal-title fw-700" id="buildingsLabel">Buildings </h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body p-0 auto-sm-height">
+                        <ul class="list-group border-0">
+                          <li class="list-group-item font-18 p-3 text-blue fw-600 border-0 border-bottom"><svg  xmlns="http://www.w3.org/2000/svg"  width="22"  height="22"  viewBox="0 0 24 24"  fill="#15375e"  class="me-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" /></svg> Saraya Plaza </li>
+                          <li class="list-group-item text-gray font-18 p-3 border-0 border-bottom"><svg  xmlns="http://www.w3.org/2000/svg"  width="22"  height="22"  viewBox="0 0 24 24"  fill="#CDCDCD"  class="me-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" /></svg> Bu haleeba Plaza</li>
+                          <li class="list-group-item text-gray font-18 p-3 border-0 border-bottom"><svg  xmlns="http://www.w3.org/2000/svg"  width="22"  height="22"  viewBox="0 0 24 24"  fill="#CDCDCD"  class="me-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" /></svg> K5</li>
+                          <li class="list-group-item text-gray font-18 p-3 border-0 border-bottom"><svg  xmlns="http://www.w3.org/2000/svg"  width="22"  height="22"  viewBox="0 0 24 24"  fill="#CDCDCD"  class="me-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" /></svg> K6</li>
+                          <li class="list-group-item text-gray font-18 p-3 border-0 border-bottom"><svg  xmlns="http://www.w3.org/2000/svg"  width="22"  height="22"  viewBox="0 0 24 24"  fill="#CDCDCD"  class="me-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" /></svg> Al Barsha Heights</li>
+                          <li class="list-group-item text-gray font-18 p-3 border-0 border-bottom"><svg  xmlns="http://www.w3.org/2000/svg"  width="22"  height="22"  viewBox="0 0 24 24"  fill="#CDCDCD"  class="me-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" /></svg> Al Khaleej</li>
+                          <li class="list-group-item font-18 p-3 text-gray fw-600 border-0 border-bottom"><svg  xmlns="http://www.w3.org/2000/svg"  width="22"  height="22"  viewBox="0 0 24 24"  fill="#CDCDCD"  class="me-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" /></svg> Saraya Plaza </li>
+                          <li class="list-group-item text-gray font-18 p-3 border-0 border-bottom"><svg  xmlns="http://www.w3.org/2000/svg"  width="22"  height="22"  viewBox="0 0 24 24"  fill="#CDCDCD"  class="me-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" /></svg> Bu haleeba Plaza</li>
+                          <li class="list-group-item text-gray font-18 p-3 border-0 border-bottom"><svg  xmlns="http://www.w3.org/2000/svg"  width="22"  height="22"  viewBox="0 0 24 24"  fill="#CDCDCD"  class="me-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" /></svg> K5</li>
+                          <li class="list-group-item text-gray font-18 p-3 border-0 border-bottom"><svg  xmlns="http://www.w3.org/2000/svg"  width="22"  height="22"  viewBox="0 0 24 24"  fill="#CDCDCD"  class="me-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" /></svg> K6</li>
+                          <li class="list-group-item text-gray font-18 p-3 border-0 border-bottom"><svg  xmlns="http://www.w3.org/2000/svg"  width="22"  height="22"  viewBox="0 0 24 24"  fill="#CDCDCD"  class="me-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" /></svg> Al Barsha Heights</li>
+                          <li class="list-group-item text-gray font-18 p-3 border-0 border-bottom"><svg  xmlns="http://www.w3.org/2000/svg"  width="22"  height="22"  viewBox="0 0 24 24"  fill="#CDCDCD"  class="me-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" /></svg> Al Khaleej</li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer d-flex flex-wrap align-items-center w-100 p-0">
+                        <div class="row w-100">
+                            <div class="col-6">
+                                <button type="button" class="btn btn-default bg-light text-gray w-100 py-2 font-18 fw-600 mt-3 hover-bg-blue">Reset</button>
+                            </div>
+                            <div class="col-6">
+                                <button type="button" class="btn btn-default bg-blue text-white w-100 py-2 font-18 fw-600 mt-3 hover-bg-blue">Done</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade modal-bottom" id="morefilters" tabindex="-1" aria-labelledby="morefiltersLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content border-0 rounded-top-5 rounded-bottom-0">
+                    <div class="modal-header">
+                        <h5 class="modal-title fw-700" id="morefilters">More Filters </h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body auto-sm-height">
+                        <div class="row mb-3">
+                            <label class="form-label d-block fw-600 font-18">Price </label>
+                            <div class="range-slider">
+                              <span class="rangeValues font-18 mb-2"></span>
+                              <input value="1000" min="1000" max="50000" step="500" type="range">
+                              <input value="50000" min="1000" max="50000" step="500" type="range">
+                            </div>
+                              <!-- <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6 col-sm-12 col-xs-12 col-12">
+                                  <label class="form-label">Mininmum </label>
+                                  <input type="text" class="form-control height-50 font-16" placeholder="0">
+                              </div>
+                              <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6 col-sm-12 col-xs-12 col-12">
+                                  <label class="form-label">Maximum </label>
+                                  <input type="text" class="form-control height-50 font-16" placeholder="Any">
+                              </div> -->
+                        </div>
+                        <div class="row mb-3">
+                            <div class="text-start">
+                                <label class="form-label d-block fw-600 font-18">Beds </label>
+                                <span class="badge bg-blue text-white font-14 fw-600 px-4 py-2 cursor-pointer text-capitalize rounded-pill mb-3">Studio</span>
+                                <span class="badge border text-gray font-14 fw-600 px-4 py-2 cursor-pointer text-capitalize rounded-pill mb-3">1</span>
+                                <span class="badge border text-gray font-14 fw-600 px-4 py-2 cursor-pointer text-capitalize rounded-pill mb-3">2</span>
+                                <span class="badge border text-gray font-14 fw-600 px-4 py-2 cursor-pointer text-capitalize rounded-pill mb-3">3</span>
+                                <span class="badge border text-gray font-14 fw-600 px-4 py-2 cursor-pointer text-capitalize rounded-pill mb-3">4</span>
+                                <span class="badge border text-gray font-14 fw-600 px-4 py-2 cursor-pointer text-capitalize rounded-pill mb-3">5</span>
+                                <span class="badge border text-gray font-14 fw-600 px-4 py-2 cursor-pointer text-capitalize rounded-pill mb-3">6</span>
+                                <span class="badge border text-gray font-14 fw-600 px-4 py-2 cursor-pointer text-capitalize rounded-pill mb-3">7</span>
+                                <span class="badge border text-gray font-14 fw-600 px-4 py-2 cursor-pointer text-capitalize rounded-pill mb-3">8+</span>
+                            </div>
+                            <div class="text-start">
+                                <label class="form-label d-block fw-600 font-18">Baths </label>
+                                <span class="badge bg-blue text-white font-14 fw-600 px-4 py-2 cursor-pointer text-capitalize rounded-pill mb-3">1</span>
+                                <span class="badge border text-gray font-14 fw-600 px-4 py-2 cursor-pointer text-capitalize rounded-pill mb-3">2</span>
+                                <span class="badge border text-gray font-14 fw-600 px-4 py-2 cursor-pointer text-capitalize rounded-pill mb-3">3</span>
+                                <span class="badge border text-gray font-14 fw-600 px-4 py-2 cursor-pointer text-capitalize rounded-pill mb-3">4</span>
+                                <span class="badge border text-gray font-14 fw-600 px-4 py-2 cursor-pointer text-capitalize rounded-pill mb-3">5</span>
+                                <span class="badge border text-gray font-14 fw-600 px-4 py-2 cursor-pointer text-capitalize rounded-pill mb-3">6</span>
+                            </div>
+                        </div>
+                        <div class="row mb-3">
+                            <label class="form-label d-block fw-600 font-18">Sq.ft area </label>
+                              <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6 col-sm-12 col-xs-12 col-12">
+                                  <label class="form-label">Mininmum </label>
+                                  <input type="text" class="form-control height-50 font-16" placeholder="0">
+                              </div>
+                              <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6 col-sm-12 col-xs-12 col-12">
+                                  <label class="form-label">Maximum </label>
+                                  <input type="text" class="form-control height-50 font-16" placeholder="Any">
+                              </div>
+                          </div>
+                          <div class="row mb-3">
+                            <label class="form-label d-block fw-600 font-18">Keywords </label>
+                              <div class="col-xxl-12 col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12 col-12">
+                                  <input type="text" class="form-control height-50 font-16" placeholder="Add relevant keywords">
+                              </div>
+                          </div>
+                    </div>
+                    <div class="modal-footer d-flex flex-wrap align-items-center w-100 p-0">
+                        <div class="row w-100">
+                            <div class="col-6">
+                                <button type="button" class="btn btn-default bg-light text-gray w-100 py-2 font-18 fw-600 mt-3 hover-bg-blue">Reset</button>
+                            </div>
+                            <div class="col-6">
+                                <button type="button" class="btn btn-default bg-blue text-white w-100 py-2 font-18 fw-600 mt-3 hover-bg-blue">Done</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.js"></script>
+
+        <script>
+
+
+            var swiper = new Swiper(".property_gallery", {
+                slidesPerView: 4,
+                spaceBetween: 30,
+                navigation: {
+                    nextEl: ".swiper-button-next",
+                    prevEl: ".swiper-button-prev",
+                },
+                breakpoints: {
+                    // When the window width is >= 320px
+                    320: {
+                        slidesPerView: 1.4,
+                        spaceBetween: 15,
+                    },
+                    400: {
+                        slidesPerView: 2.2,
+                        spaceBetween: 15,
+                    },
+                    // When the window width is >= 640px
+                    640: {
+                        slidesPerView: 3.7,
+                        spaceBetween: 20,
+                    },
+                    // When the window width is >= 1024px
+                    1024: {
+                        slidesPerView: 4.1,
+                        spaceBetween: 20,
+                    },
+                    // When the window width is >= 1440px
+                    1440: {
+                        slidesPerView: 4.4,
+                        spaceBetween: 20,
+                    },
+                },
+            });
+
+            var swiper = new Swiper(".apartment_type_scroller", {
+              slidesPerView: 4,
+              spaceBetween: 10,
+              pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+              },
+              breakpoints: {
+                // When the window width is >= 320px
+                320: {
+                  slidesPerView: 1.5,
+                  spaceBetween: 10,
+                },
+                400: {
+                  slidesPerView: 1.5,
+                  spaceBetween: 15,
+                },
+                // When the window width is >= 640px
+                640: {
+                  slidesPerView: 2.1,
+                  spaceBetween: 20,
+                },
+                // When the window width is >= 1024px
+                1024: {
+                  slidesPerView: 3,
+                  spaceBetween: 15,
+                },
+                // When the window width is >= 1440px
+                1440: {
+                  slidesPerView: 4,
+                  spaceBetween: 15,
+                },
+              },
+            });
+
+            var swiper = new Swiper(".apartment_building", {
+              slidesPerView: 3,
+              spaceBetween: 10,
+              pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+              },
+              breakpoints: {
+                // When the window width is >= 320px
+                320: {
+                  slidesPerView: 1.1,
+                  spaceBetween: 10,
+                },
+                400: {
+                  slidesPerView: 1.5,
+                  spaceBetween: 15,
+                },
+                // When the window width is >= 640px
+                640: {
+                  slidesPerView: 2.1,
+                  spaceBetween: 20,
+                },
+                // When the window width is >= 1024px
+                1024: {
+                  slidesPerView: 2.5,
+                  spaceBetween: 15,
+                },
+                // When the window width is >= 1440px
+                1440: {
+                  slidesPerView: 3,
+                  spaceBetween: 15,
+                },
+              },
+            });
+
+
+        </script>
+
+        <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBCOG6E5SOknPmpX-CvDMHYt7h4HoNPDFg&callback=initMap"></script>
+        <script>
+            $(document).ready(function () {
+                if ($.fn.fancybox) {
+                    $("[data-fancybox='gallery']").fancybox({
+                        // Enable the toolbar (with next/prev buttons)
+                        buttons: [
+                            "zoom",  // Zoom button (optional)
+                            "close", // Close button
+                            "prev",  // Previous button
+                            "next"   // Next button
+                        ],
+                        // Optional: Enable thumbnail navigation
+                        thumbs: {
+                            autoStart: true,  // Automatically show thumbnails in the toolbar
+                        }
+                    });
+                } else {
+                    console.error("Fancybox is not loaded.");
+                }
+            });
+        </script>
+
+        <script type="text/javascript">
+                var swiper = new Swiper(".apartment_mob", {
+                    slidesPerView: 1.2, // Show part of the next slide
+                    spaceBetween: 10,
+                    centeredSlides: true,
+                    loop: true,
+                    pagination: {
+                        el: ".swiper-pagination",
+                        clickable: true,
+                    },
+                });
+
+
+           var map;
+            var sarayaplaza;
+            var infoWindow;
+
+            function initMap() {
+              // Initialize map
+              map = new google.maps.Map(document.getElementById('propertymap'), {
+                center: {lat: 25.264804, lng: 55.3288199},
+                mapTypeControl: false,
+                zoom: 12,
+                styles: [
+                  {
+                    "elementType": "geometry",
+                    "stylers": [
+                      {
+                        "color": "#f5f5f5"
+                      }
+                    ]
+                  },
+                  {
+                    "elementType": "labels.icon",
+                    "stylers": [
+                      {
+                        "visibility": "off"
+                      }
+                    ]
+                  },
+                  {
+                    "elementType": "labels.text.fill",
+                    "stylers": [
+                      {
+                        "color": "#616161"
+                      }
+                    ]
+                  },
+                  {
+                    "elementType": "labels.text.stroke",
+                    "stylers": [
+                      {
+                        "color": "#f5f5f5"
+                      }
+                    ]
+                  },
+                  {
+                    "featureType": "administrative.land_parcel",
+                    "elementType": "labels.text.fill",
+                    "stylers": [
+                      {
+                        "color": "#bdbdbd"
+                      }
+                    ]
+                  },
+                  {
+                    "featureType": "poi",
+                    "elementType": "geometry",
+                    "stylers": [
+                      {
+                        "color": "#eeeeee"
+                      }
+                    ]
+                  },
+                  {
+                    "featureType": "poi",
+                    "elementType": "labels.text.fill",
+                    "stylers": [
+                      {
+                        "color": "#757575"
+                      }
+                    ]
+                  },
+                  {
+                    "featureType": "poi.park",
+                    "elementType": "geometry",
+                    "stylers": [
+                      {
+                        "color": "#e5e5e5"
+                      }
+                    ]
+                  },
+                  {
+                    "featureType": "poi.park",
+                    "elementType": "labels.text.fill",
+                    "stylers": [
+                      {
+                        "color": "#9e9e9e"
+                      }
+                    ]
+                  },
+                  {
+                    "featureType": "road",
+                    "elementType": "geometry",
+                    "stylers": [
+                      {
+                        "color": "#ffffff"
+                      }
+                    ]
+                  },
+                  {
+                    "featureType": "road.arterial",
+                    "elementType": "labels.text.fill",
+                    "stylers": [
+                      {
+                        "color": "#757575"
+                      }
+                    ]
+                  },
+                  {
+                    "featureType": "road.highway",
+                    "elementType": "geometry",
+                    "stylers": [
+                      {
+                        "color": "#dadada"
+                      }
+                    ]
+                  },
+                  {
+                    "featureType": "road.highway",
+                    "elementType": "labels.text.fill",
+                    "stylers": [
+                      {
+                        "color": "#616161"
+                      }
+                    ]
+                  },
+                  {
+                    "featureType": "road.local",
+                    "elementType": "labels.text.fill",
+                    "stylers": [
+                      {
+                        "color": "#9e9e9e"
+                      }
+                    ]
+                  },
+                  {
+                    "featureType": "transit.line",
+                    "elementType": "geometry",
+                    "stylers": [
+                      {
+                        "color": "#e5e5e5"
+                      }
+                    ]
+                  },
+                  {
+                    "featureType": "transit.station",
+                    "elementType": "geometry",
+                    "stylers": [
+                      {
+                        "color": "#eeeeee"
+                      }
+                    ]
+                  },
+                  {
+                    "featureType": "water",
+                    "elementType": "geometry",
+                    "stylers": [
+                      {
+                        "color": "#C9C9C9"
+                      }
+                    ]
+                  },
+                  {
+                    "featureType": "water",
+                    "elementType": "labels.text.fill",
+                    "stylers": [
+                      {
+                        "color": "#9e9e9e"
+                      }
+                    ]
+                  }
+                ]
+              });
+           // Custom red marker icon
+          var Customicon = {
+            url: "images/map-icon.png", // URL to a red marker icon
+          };
+
+          // Create an InfoWindow
+          infoWindow = new google.maps.InfoWindow();
+
+
+          sarayaplaza = new google.maps.Marker({
+            position: new google.maps.LatLng(25.2612743, 55.3268505),
+            title: 'Saraya Plaza',
+            map: map,
+            icon: Customicon
+          });
+
+          apitower = new google.maps.Marker({
+            position: new google.maps.LatLng(25.0969063, 55.1736492),
+            title: 'API Tower',
+            map: map,
+            icon: Customicon
+          });
+         
+
+          google.maps.event.addListener(sarayaplaza, 'click', function() {
+              infoWindow.setContent(`
+                <div style="font-family: 'Proxima Nova', sans-serif; max-width: 250px;">
+                  <img src="images/saraya-plaza.jpg" alt="Saraya Plaza" style="width: 100%; height: auto; border-radius: 5px;">
+                  <h6 style="display: block; margin: 15px 0;">Saraya Plaza </h6>
+                  Al Muraqqabat Rd - 80 Al Rigga Rd - near Deira Clocktower - Deira - Dubai
+                </div>
+              `);
+              infoWindow.open(map, sarayaplaza);
+            });
+        }
+
+        </script>
+    </body>
+    </html>
